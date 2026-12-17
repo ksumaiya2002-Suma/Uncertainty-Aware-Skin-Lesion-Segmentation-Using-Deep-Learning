@@ -1,0 +1,79 @@
+{
+    "project": "Uncertainty-Aware Skin-Lesion Segmentation Using Deep Learning",
+    "phase": "6",
+    "sub_phase": "6.1.1",
+    "model_name": "Baseline U-Net",
+    "dataset": "ISIC 2018 Task 1",
+    "input": {
+        "channels": 3,
+        "height": 512,
+        "width": 512,
+        "format": "RGB",
+        "tensor_layout": "BCHW"
+    },
+    "output": {
+        "channels": 1,
+        "height": 512,
+        "width": 512,
+        "activation": "No sigmoid in model; raw logits",
+        "task": "Binary skin-lesion segmentation"
+    },
+    "encoder": {
+        "levels": 4,
+        "base_channels": 32,
+        "channel_progression": [
+            32,
+            64,
+            128,
+            256
+        ],
+        "convolutions_per_block": 2,
+        "kernel_size": 3,
+        "padding": 1,
+        "activation": "ReLU",
+        "normalization": "BatchNorm2d",
+        "downsampling": "MaxPool2d",
+        "pool_kernel_size": 2,
+        "pool_stride": 2
+    },
+    "bottleneck": {
+        "input_channels": 256,
+        "output_channels": 512,
+        "convolutions": 2,
+        "kernel_size": 3,
+        "activation": "ReLU",
+        "normalization": "BatchNorm2d"
+    },
+    "decoder": {
+        "channel_progression": [
+            256,
+            128,
+            64,
+            32
+        ],
+        "upsampling": "ConvTranspose2d",
+        "kernel_size": 2,
+        "stride": 2,
+        "skip_connections": true,
+        "skip_connection_method": "Concatenation",
+        "convolutions_per_block": 2
+    },
+    "final_layer": {
+        "type": "Conv2d",
+        "kernel_size": 1,
+        "output_channels": 1,
+        "activation": "None"
+    },
+    "design_constraints": {
+        "input_dimensions_divisible_by": 16,
+        "preserve_spatial_resolution": true,
+        "binary_segmentation": true,
+        "training_not_started": true
+    },
+    "planned_loss": [
+        "Binary Cross Entropy With Logits",
+        "Dice Loss",
+        "Combined BCE-Dice Loss"
+    ],
+    "configuration_timestamp": "2026-11-07T16:18:49.132075"
+}

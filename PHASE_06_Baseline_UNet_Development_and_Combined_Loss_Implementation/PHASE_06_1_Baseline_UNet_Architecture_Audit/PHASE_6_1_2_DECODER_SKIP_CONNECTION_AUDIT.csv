@@ -1,0 +1,5 @@
+Stage,Decoder_Channels,Upsampled_Height,Upsampled_Width,Skip_Channels,Skip_Height,Skip_Width,Spatial_Match,Concatenated_Channels
+Decoder Level 1,256,64,64,256,64,64,True,512
+Decoder Level 2,128,128,128,128,128,128,True,256
+Decoder Level 3,64,256,256,64,256,256,True,128
+Decoder Level 4,32,512,512,32,512,512,True,64

@@ -1,0 +1,5 @@
+Decoder_Level,Upsample_Input_Channels,Upsample_Output_Channels,Skip_Channels,Concatenated_Channels,Upsample_Valid,Concatenation_Valid
+1,512,256,256,512,True,True
+2,256,128,128,256,True,True
+3,128,64,64,128,True,True
+4,64,32,32,64,True,True

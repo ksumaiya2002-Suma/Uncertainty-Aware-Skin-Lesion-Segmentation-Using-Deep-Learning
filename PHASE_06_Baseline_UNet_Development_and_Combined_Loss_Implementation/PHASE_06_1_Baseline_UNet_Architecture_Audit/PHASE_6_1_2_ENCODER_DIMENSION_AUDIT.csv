@@ -1,0 +1,5 @@
+Stage,Channels,Height,Width,Spatial_Resolution
+Encoder Level 1,32,512,512,512x512
+Encoder Level 2,64,256,256,256x256
+Encoder Level 3,128,128,128,128x128
+Encoder Level 4,256,64,64,64x64

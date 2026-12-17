@@ -1,0 +1,110 @@
+{
+    "phase": "6.1.2",
+    "audit": "U-Net Spatial Dimension Validation",
+    "timestamp": "2026-11-07T16:20:00.461485",
+    "input_shape": [
+        3,
+        512,
+        512
+    ],
+    "encoder_stages": [
+        {
+            "Stage": "Encoder Level 1",
+            "Channels": 32,
+            "Height": 512,
+            "Width": 512,
+            "Spatial_Resolution": "512x512"
+        },
+        {
+            "Stage": "Encoder Level 2",
+            "Channels": 64,
+            "Height": 256,
+            "Width": 256,
+            "Spatial_Resolution": "256x256"
+        },
+        {
+            "Stage": "Encoder Level 3",
+            "Channels": 128,
+            "Height": 128,
+            "Width": 128,
+            "Spatial_Resolution": "128x128"
+        },
+        {
+            "Stage": "Encoder Level 4",
+            "Channels": 256,
+            "Height": 64,
+            "Width": 64,
+            "Spatial_Resolution": "64x64"
+        }
+    ],
+    "bottleneck": {
+        "Stage": "Bottleneck",
+        "Channels": 512,
+        "Height": 32,
+        "Width": 32,
+        "Spatial_Resolution": "32x32"
+    },
+    "decoder_stages": [
+        {
+            "Stage": "Decoder Level 1",
+            "Decoder_Channels": 256,
+            "Upsampled_Height": 64,
+            "Upsampled_Width": 64,
+            "Skip_Channels": 256,
+            "Skip_Height": 64,
+            "Skip_Width": 64,
+            "Spatial_Match": true,
+            "Concatenated_Channels": 512
+        },
+        {
+            "Stage": "Decoder Level 2",
+            "Decoder_Channels": 128,
+            "Upsampled_Height": 128,
+            "Upsampled_Width": 128,
+            "Skip_Channels": 128,
+            "Skip_Height": 128,
+            "Skip_Width": 128,
+            "Spatial_Match": true,
+            "Concatenated_Channels": 256
+        },
+        {
+            "Stage": "Decoder Level 3",
+            "Decoder_Channels": 64,
+            "Upsampled_Height": 256,
+            "Upsampled_Width": 256,
+            "Skip_Channels": 64,
+            "Skip_Height": 256,
+            "Skip_Width": 256,
+            "Spatial_Match": true,
+            "Concatenated_Channels": 128
+        },
+        {
+            "Stage": "Decoder Level 4",
+            "Decoder_Channels": 32,
+            "Upsampled_Height": 512,
+            "Upsampled_Width": 512,
+            "Skip_Channels": 32,
+            "Skip_Height": 512,
+            "Skip_Width": 512,
+            "Spatial_Match": true,
+            "Concatenated_Channels": 64
+        }
+    ],
+    "final_output_shape": [
+        1,
+        512,
+        512
+    ],
+    "checks_total": 6,
+    "checks_passed": 6,
+    "checks_failed": 0,
+    "checks": {
+        "Input dimensions divisible by pooling factor": true,
+        "Encoder stages generated correctly": true,
+        "Bottleneck dimensions valid": true,
+        "Decoder stages generated correctly": true,
+        "All skip connections spatially compatible": true,
+        "Final output resolution preserved": true
+    },
+    "overall_status": "PASS"
+}

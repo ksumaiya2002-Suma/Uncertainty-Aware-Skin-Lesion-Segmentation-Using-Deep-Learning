@@ -1,0 +1,11 @@
+Component,Input_Channels,Output_Channels,Trainable_Parameters,Skip_Channels,Concatenated_Channels,Upsampling_Parameters
+Encoder Level 1,3,32,10208,,,
+Encoder Level 2,32,64,55552,,,
+Encoder Level 3,64,128,221696,,,
+Encoder Level 4,128,256,885760,,,
+Bottleneck,256,512,3540992,,,
+Decoder Level 1,512,256,2295040,256.0,512.0,524544.0
+Decoder Level 2,256,128,574080,128.0,256.0,131200.0
+Decoder Level 3,128,64,143680,64.0,128.0,32832.0
+Decoder Level 4,64,32,36000,32.0,64.0,8224.0
+Final 1x1 Convolution,32,1,33,,,
