@@ -1,0 +1,10 @@
+Image_ID,Strategy,Mask_Shape,Mask_Unique_Values,Image_Mask_Alignment,Binary_Mask_Preservation
+ISIC_0000157,Black Padding,"(384, 384)","[0, 255]",True,True
+ISIC_0000157,Reflection Padding,"(384, 384)","[0, 255]",True,True
+ISIC_0000157,Mean-Colour Padding,"(384, 384)","[0, 255]",True,True
+ISIC_0012725,Black Padding,"(384, 384)","[0, 255]",True,True
+ISIC_0012725,Reflection Padding,"(384, 384)","[0, 255]",True,True
+ISIC_0012725,Mean-Colour Padding,"(384, 384)","[0, 255]",True,True
+ISIC_0014862,Black Padding,"(384, 384)","[0, 255]",True,True
+ISIC_0014862,Reflection Padding,"(384, 384)","[0, 255]",True,True
+ISIC_0014862,Mean-Colour Padding,"(384, 384)","[0, 255]",True,True

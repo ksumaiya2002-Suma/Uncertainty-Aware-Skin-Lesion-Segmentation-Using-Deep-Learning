@@ -1,0 +1,10 @@
+Image_ID,Image_Height,Image_Width,Mask_Height,Mask_Width,Dimension_Match,Mask_Unique_Values,Binary_Mask_Valid,Lesion_Area_Percentage,Visual_Status
+ISIC_0000112,1536,2048,1536,2048,True,"[0, 255]",True,20.266342163085938,Displayed for manual inspection
+ISIC_0000426,2304,3072,2304,3072,True,"[0, 255]",True,56.16832309299045,Displayed for manual inspection
+ISIC_0000514,802,919,802,919,True,"[0, 255]",True,13.005028234636479,Displayed for manual inspection
+ISIC_0000555,680,833,680,833,True,"[0, 255]",True,19.456959254289952,Displayed for manual inspection
+ISIC_0006114,2016,3024,2016,3024,True,"[0, 255]",True,4.916996698370706,Displayed for manual inspection
+ISIC_0010374,768,1024,768,1024,True,"[0, 255]",True,43.240102132161454,Displayed for manual inspection
+ISIC_0010850,768,1024,768,1024,True,"[0, 255]",True,13.634872436523438,Displayed for manual inspection
+ISIC_0011333,768,1024,768,1024,True,"[0, 255]",True,34.587351481119796,Displayed for manual inspection
+ISIC_0014919,4459,6708,4459,6708,True,"[0, 255]",True,17.541472741173372,Displayed for manual inspection

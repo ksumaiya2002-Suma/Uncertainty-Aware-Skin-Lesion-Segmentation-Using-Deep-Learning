@@ -1,0 +1,22 @@
+PHASE 4.3.6 - PRELIMINARY PADDING STRATEGY SELECTION
+======================================================================
+Representative images evaluated: 3
+Padding strategies evaluated: 3
+Experimental records: 9
+Missing combinations: 0
+Duplicate combinations: 0
+
+AGGREGATED RESULTS
+           Strategy  Boundary_Mean_Absolute_Difference  Boundary_Median_Absolute_Difference  Boundary_Max_Absolute_Difference  Combined_Boundary_Score  Pilot_Rank
+ Reflection Padding                          11.985677                            10.888889                         77.333333                33.402633           1
+Mean-Colour Padding                          27.100839                            26.333333                         95.888889                49.774354           2
+      Black Padding                         174.628617                           175.888891                        208.111109               186.209539           3
+
+Leading pilot candidate: Reflection Padding
+
+DECISION STATUS: PROVISIONAL
+The recommendation is based on representative samples only.
+Full-dataset validation and model-level evaluation are required
+before final preprocessing strategy selection.
+
+Original source images and masks were not modified.
