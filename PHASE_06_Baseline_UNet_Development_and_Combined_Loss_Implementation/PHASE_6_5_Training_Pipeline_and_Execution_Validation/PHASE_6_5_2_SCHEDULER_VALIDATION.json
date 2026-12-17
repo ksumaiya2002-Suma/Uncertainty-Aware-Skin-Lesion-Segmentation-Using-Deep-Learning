@@ -1,0 +1,185 @@
+{
+    "phase": "6.5.2",
+    "title": "Learning Rate Scheduler Behaviour Validation",
+    "timestamp": "2026-11-07T17:36:21.777398",
+    "method": "Isolated dummy-parameter simulations",
+    "results": {
+        "C1_AdamW": {
+            "ReduceLROnPlateau": {
+                "initial_lr": 0.0001,
+                "final_lr": 5e-05,
+                "simulated_validation_losses": [
+                    1.1,
+                    1.2,
+                    1.3,
+                    1.4
+                ],
+                "learning_rate_reduced": true,
+                "scheduler_state_available": true
+            },
+            "CosineAnnealingLR": {
+                "initial_lr": 0.0001,
+                "final_lr": 1e-07,
+                "epochs_simulated": 30,
+                "minimum_lr": 1e-07,
+                "learning_rate_reached_minimum": true,
+                "learning_rate_history": [
+                    0.0001,
+                    9.972636867364526e-05,
+                    9.89084726566536e-05,
+                    9.755527298894293e-05,
+                    9.568159560924791e-05,
+                    9.330796891903273e-05,
+                    9.046039886902864e-05,
+                    8.717008403259584e-05,
+                    8.347307378762497e-05,
+                    7.940987335200904e-05,
+                    7.502500000000001e-05,
+                    7.036649532163624e-05,
+                    6.548539886902864e-05,
+                    6.043518895634709e-05,
+                    5.527119674021931e-05,
+                    5.0050000000000024e-05,
+                    4.482880325978073e-05,
+                    3.966481104365293e-05,
+                    3.4614601130971394e-05,
+                    2.9733504678363795e-05,
+                    2.5075000000000017e-05,
+                    2.0690126647990977e-05,
+                    1.6626926212375052e-05,
+                    1.2929915967404175e-05,
+                    9.639601130971386e-06,
+                    6.792031080967291e-06,
+                    4.418404390752084e-06,
+                    2.5447270110570826e-06,
+                    1.1915273433464065e-06,
+                    3.736313263547438e-07,
+                    1e-07
+                ]
+            }
+        },
+        "C2_Adam": {
+            "ReduceLROnPlateau": {
+                "initial_lr": 0.0001,
+                "final_lr": 5e-05,
+                "simulated_validation_losses": [
+                    1.1,
+                    1.2,
+                    1.3,
+                    1.4
+                ],
+                "learning_rate_reduced": true,
+                "scheduler_state_available": true
+            },
+            "CosineAnnealingLR": {
+                "initial_lr": 0.0001,
+                "final_lr": 1e-07,
+                "epochs_simulated": 30,
+                "minimum_lr": 1e-07,
+                "learning_rate_reached_minimum": true,
+                "learning_rate_history": [
+                    0.0001,
+                    9.972636867364526e-05,
+                    9.89084726566536e-05,
+                    9.755527298894293e-05,
+                    9.568159560924791e-05,
+                    9.330796891903273e-05,
+                    9.046039886902864e-05,
+                    8.717008403259584e-05,
+                    8.347307378762497e-05,
+                    7.940987335200904e-05,
+                    7.502500000000001e-05,
+                    7.036649532163624e-05,
+                    6.548539886902864e-05,
+                    6.043518895634709e-05,
+                    5.527119674021931e-05,
+                    5.0050000000000024e-05,
+                    4.482880325978073e-05,
+                    3.966481104365293e-05,
+                    3.4614601130971394e-05,
+                    2.9733504678363795e-05,
+                    2.5075000000000017e-05,
+                    2.0690126647990977e-05,
+                    1.6626926212375052e-05,
+                    1.2929915967404175e-05,
+                    9.639601130971386e-06,
+                    6.792031080967291e-06,
+                    4.418404390752084e-06,
+                    2.5447270110570826e-06,
+                    1.1915273433464065e-06,
+                    3.736313263547438e-07,
+                    1e-07
+                ]
+            }
+        },
+        "C3_SGD": {
+            "ReduceLROnPlateau": {
+                "initial_lr": 0.01,
+                "final_lr": 0.005,
+                "simulated_validation_losses": [
+                    1.1,
+                    1.2,
+                    1.3,
+                    1.4
+                ],
+                "learning_rate_reduced": true,
+                "scheduler_state_available": true
+            },
+            "CosineAnnealingLR": {
+                "initial_lr": 0.01,
+                "final_lr": 1e-07,
+                "epochs_simulated": 30,
+                "minimum_lr": 1e-07,
+                "learning_rate_reached_minimum": true,
+                "learning_rate_history": [
+                    0.01,
+                    0.009972609750746599,
+                    0.009890739096288991,
+                    0.009755285028649953,
+                    0.009567731610940121,
+                    0.009330133717652005,
+                    0.009045094521025018,
+                    0.008715736970145696,
+                    0.008345669575263972,
+                    0.00793894687219975,
+                    0.0075000250000000004,
+                    0.007033712878546849,
+                    0.006545119521025019,
+                    0.006039598058504256,
+                    0.005522687089915106,
+                    0.005000050000000002,
+                    0.004477412910084898,
+                    0.003960501941495745,
+                    0.003454980478974983,
+                    0.002966387121453154,
+                    0.0025000750000000013,
+                    0.0020611531278002496,
+                    0.0016544304247360288,
+                    0.001284363029854304,
+                    0.0009550054789749823,
+                    0.0006699662823479958,
+                    0.00043236838905987734,
+                    0.00024481497135004715,
+                    0.00010936090371100827,
+                    2.7490249253401413e-05,
+                    1e-07
+                ]
+            }
+        }
+    },
+    "validation_checks": {
+        "C1_AdamW ReduceLROnPlateau reduces LR": true,
+        "C1_AdamW CosineAnnealingLR reaches eta_min": true,
+        "C2_Adam ReduceLROnPlateau reduces LR": true,
+        "C2_Adam CosineAnnealingLR reaches eta_min": true,
+        "C3_SGD ReduceLROnPlateau reduces LR": true,
+        "C3_SGD CosineAnnealingLR reaches eta_min": true,
+        "All six scheduler simulations completed": true
+    },
+    "total_checks": 7,
+    "passed_checks": 7,
+    "failed_checks": 0,
+    "actual_unet_training_performed": false,
+    "actual_unet_parameters_modified": false,
+    "best_scheduler_selected": false
+}

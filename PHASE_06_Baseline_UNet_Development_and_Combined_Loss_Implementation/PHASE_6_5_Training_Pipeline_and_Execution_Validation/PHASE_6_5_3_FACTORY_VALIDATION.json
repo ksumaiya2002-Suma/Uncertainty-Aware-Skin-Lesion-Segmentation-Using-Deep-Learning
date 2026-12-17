@@ -1,0 +1,81 @@
+{
+    "phase": "6.5.3",
+    "timestamp": "2026-11-07T17:37:25.219706",
+    "module_path": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_5/PHASE_6_5_3/optimizer_scheduler_factory.py",
+    "optimizer_names": [
+        "C1_AdamW",
+        "C2_Adam",
+        "C3_SGD"
+    ],
+    "scheduler_names": [
+        "S1_ReduceLROnPlateau",
+        "S2_CosineAnnealingLR"
+    ],
+    "combination_results": {
+        "C1_AdamW": {
+            "S1_ReduceLROnPlateau": {
+                "optimizer_created": true,
+                "scheduler_created": true,
+                "parameter_match": true,
+                "optimizer_state_empty": true,
+                "initial_learning_rate": 0.0001
+            },
+            "S2_CosineAnnealingLR": {
+                "optimizer_created": true,
+                "scheduler_created": true,
+                "parameter_match": true,
+                "optimizer_state_empty": true,
+                "initial_learning_rate": 0.0001
+            }
+        },
+        "C2_Adam": {
+            "S1_ReduceLROnPlateau": {
+                "optimizer_created": true,
+                "scheduler_created": true,
+                "parameter_match": true,
+                "optimizer_state_empty": true,
+                "initial_learning_rate": 0.0001
+            },
+            "S2_CosineAnnealingLR": {
+                "optimizer_created": true,
+                "scheduler_created": true,
+                "parameter_match": true,
+                "optimizer_state_empty": true,
+                "initial_learning_rate": 0.0001
+            }
+        },
+        "C3_SGD": {
+            "S1_ReduceLROnPlateau": {
+                "optimizer_created": true,
+                "scheduler_created": true,
+                "parameter_match": true,
+                "optimizer_state_empty": true,
+                "initial_learning_rate": 0.01
+            },
+            "S2_CosineAnnealingLR": {
+                "optimizer_created": true,
+                "scheduler_created": true,
+                "parameter_match": true,
+                "optimizer_state_empty": true,
+                "initial_learning_rate": 0.01
+            }
+        }
+    },
+    "validation_checks": {
+        "Reusable Python module saved": true,
+        "Saved module imported successfully": true,
+        "Three optimizer configurations available": true,
+        "Two scheduler configurations available": true,
+        "All six combinations created": true,
+        "All optimizers match model parameters": true,
+        "All optimizer states remain empty": true,
+        "All optimizer and scheduler objects created": true
+    },
+    "total_checks": 8,
+    "passed_checks": 8,
+    "failed_checks": 0,
+    "training_performed": false,
+    "optimizer_updates_performed": false,
+    "model_parameters_modified": false,
+    "best_combination_selected": false
+}

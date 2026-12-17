@@ -1,0 +1,87 @@
+{
+    "phase": "6.5.1",
+    "timestamp": "2026-11-07T17:35:06.044524",
+    "optimizer_results": {
+        "C1_AdamW": {
+            "optimizer": "AdamW",
+            "learning_rate": 0.0001,
+            "weight_decay": 0.0001,
+            "parameter_count": 7763041,
+            "parameter_match": true,
+            "learning_rate_valid": true,
+            "optimizer_state_empty": true
+        },
+        "C2_Adam": {
+            "optimizer": "Adam",
+            "learning_rate": 0.0001,
+            "weight_decay": 0.0,
+            "parameter_count": 7763041,
+            "parameter_match": true,
+            "learning_rate_valid": true,
+            "optimizer_state_empty": true
+        },
+        "C3_SGD": {
+            "optimizer": "SGD",
+            "learning_rate": 0.01,
+            "weight_decay": 0.0001,
+            "parameter_count": 7763041,
+            "parameter_match": true,
+            "learning_rate_valid": true,
+            "optimizer_state_empty": true
+        }
+    },
+    "scheduler_results": {
+        "C1_AdamW": {
+            "S1_ReduceLROnPlateau": {
+                "created": true,
+                "initial_lr": 0.0001,
+                "optimizer_state_empty": true
+            },
+            "S2_CosineAnnealingLR": {
+                "created": true,
+                "initial_lr": 0.0001,
+                "optimizer_state_empty": true
+            }
+        },
+        "C2_Adam": {
+            "S1_ReduceLROnPlateau": {
+                "created": true,
+                "initial_lr": 0.0001,
+                "optimizer_state_empty": true
+            },
+            "S2_CosineAnnealingLR": {
+                "created": true,
+                "initial_lr": 0.0001,
+                "optimizer_state_empty": true
+            }
+        },
+        "C3_SGD": {
+            "S1_ReduceLROnPlateau": {
+                "created": true,
+                "initial_lr": 0.01,
+                "optimizer_state_empty": true
+            },
+            "S2_CosineAnnealingLR": {
+                "created": true,
+                "initial_lr": 0.01,
+                "optimizer_state_empty": true
+            }
+        }
+    },
+    "validation_checks": {
+        "Baseline model available": true,
+        "Trainable parameters available": true,
+        "Three optimizer candidates created": true,
+        "All optimizer parameters match model": true,
+        "All learning rates valid": true,
+        "Optimizer states remain empty": true,
+        "Two scheduler types tested per optimizer": true,
+        "All schedulers created successfully": true,
+        "No optimizer updates performed": true
+    },
+    "total_checks": 9,
+    "passed_checks": 9,
+    "failed_checks": 0,
+    "training_performed": false,
+    "optimizer_updates_performed": false
+}

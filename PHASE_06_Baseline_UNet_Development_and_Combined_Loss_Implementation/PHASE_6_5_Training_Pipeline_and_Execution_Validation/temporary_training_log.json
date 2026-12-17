@@ -1,0 +1,29 @@
+[
+    {
+        "epoch": 1,
+        "train_loss": 0.85,
+        "validation_loss": 0.82,
+        "dice_score": 0.65,
+        "iou_score": 0.48,
+        "learning_rate": 0.0001,
+        "epoch_duration_seconds": 120.5
+    },
+    {
+        "epoch": 2,
+        "train_loss": 0.72,
+        "validation_loss": 0.75,
+        "dice_score": 0.7,
+        "iou_score": 0.54,
+        "learning_rate": 0.0001,
+        "epoch_duration_seconds": 118.2
+    },
+    {
+        "epoch": 3,
+        "train_loss": 0.65,
+        "validation_loss": 0.68,
+        "dice_score": 0.74,
+        "iou_score": 0.59,
+        "learning_rate": 5e-05,
+        "epoch_duration_seconds": 116.8
+    }
+]

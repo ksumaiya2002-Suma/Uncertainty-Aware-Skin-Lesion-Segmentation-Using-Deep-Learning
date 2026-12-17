@@ -1,0 +1,53 @@
+{
+    "experiment_name": "ISIC2018_Baseline_UNet",
+    "model": {
+        "architecture": "Baseline U-Net",
+        "input_channels": 3,
+        "output_channels": 1,
+        "trainable_parameters": 7763041
+    },
+    "data": {
+        "dataset": "ISIC 2018 Task 1",
+        "training_samples": 2594,
+        "validation_samples": 100,
+        "training_batch_size": 4,
+        "validation_batch_size": 4,
+        "training_batches_per_epoch": 649,
+        "validation_batches_per_epoch": 25
+    },
+    "training": {
+        "planned_epochs": 30,
+        "validation_frequency": 1,
+        "shuffle_training": true,
+        "shuffle_validation": false,
+        "gradient_clipping_enabled": true,
+        "max_gradient_norm": 1.0,
+        "mixed_precision": "Enable only when CUDA is available",
+        "resume_training": true
+    },
+    "early_stopping": {
+        "enabled": true,
+        "monitor": "validation_loss",
+        "mode": "min",
+        "patience": 8,
+        "min_delta": 0.0001
+    },
+    "checkpoint": {
+        "save_latest_every_epoch": true,
+        "save_best_model": true,
+        "monitor": "validation_loss",
+        "mode": "min",
+        "save_optimizer_state": true,
+        "save_scheduler_state": true,
+        "save_epoch_and_metrics": true
+    },
+    "reproducibility": {
+        "random_seed": 42,
+        "save_configuration": true
+    },
+    "status": {
+        "configuration_only": true,
+        "training_performed": false,
+        "optimizer_updates_performed": false
+    }
+}
