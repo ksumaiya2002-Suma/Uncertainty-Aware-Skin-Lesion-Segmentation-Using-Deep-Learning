@@ -1,0 +1,32 @@
+{
+    "phase": "5.5.11",
+    "training_samples": 2594,
+    "validation_samples": 100,
+    "training_batches": 649,
+    "validation_batches": 25,
+    "training_batch_size": 4,
+    "validation_batch_size": 4,
+    "training_unique_ids": 2594,
+    "validation_unique_ids": 100,
+    "overlapping_ids": [],
+    "training_duplicate_ids": 0,
+    "validation_duplicate_ids": 0,
+    "training_transform_count": 8,
+    "validation_transform_count": 0,
+    "normalization_consistent": true,
+    "audit_checks": {
+        "Training dataset size": true,
+        "Validation dataset size": true,
+        "Training IDs unique": true,
+        "Validation IDs unique": true,
+        "Training-validation separation": true,
+        "Training batch configuration": true,
+        "Validation batch configuration": true,
+        "Training augmentation configured": true,
+        "Validation identity transform configured": true,
+        "Normalization parameters consistent": true
+    },
+    "overall_status": "PASS",
+    "model_training_performed": false,
+    "dataset_files_modified": false
+}

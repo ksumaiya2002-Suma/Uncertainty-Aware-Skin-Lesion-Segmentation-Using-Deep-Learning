@@ -1,0 +1,3 @@
+Dataset,Small (<5%),Medium (5–20%),Large (>=20%)
+Training,876,952,766
+Validation,13,47,40

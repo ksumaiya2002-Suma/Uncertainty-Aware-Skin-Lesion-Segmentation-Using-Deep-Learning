@@ -1,0 +1,26 @@
+{
+    "phase": "5.2.2",
+    "expected_training_records": 2594,
+    "actual_training_records": 2594,
+    "matched_preprocessing_ids": 2594,
+    "unmatched_preprocessing_ids": 0,
+    "successful_preprocessing_records": 2594,
+    "existing_processed_images": 2594,
+    "existing_processed_masks": 2594,
+    "missing_processed_images": 0,
+    "missing_processed_masks": 0,
+    "duplicate_image_paths": 0,
+    "duplicate_mask_paths": 0,
+    "checks": {
+        "training_record_count": true,
+        "training_duplicate_ids": true,
+        "preprocessing_duplicate_ids": true,
+        "preprocessing_id_matching": true,
+        "preprocessing_status": true,
+        "processed_images_exist": true,
+        "processed_masks_exist": true,
+        "image_path_uniqueness": true,
+        "mask_path_uniqueness": true
+    },
+    "overall_status": "PASS"
+}

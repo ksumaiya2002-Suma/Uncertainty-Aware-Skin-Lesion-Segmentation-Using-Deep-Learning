@@ -1,0 +1,15 @@
+{
+    "phase": "5.5.3",
+    "seed_a": 42,
+    "seed_b": 123,
+    "requested_samples": 12,
+    "successfully_processed": 12,
+    "processing_failures": 0,
+    "same_seed_reproducibility_pass": 12,
+    "geometry_valid": 12,
+    "binary_mask_valid": 12,
+    "different_seed_image_changes": 12,
+    "different_seed_mask_changes": 9,
+    "original_data_modified": false,
+    "model_training_performed": false
+}

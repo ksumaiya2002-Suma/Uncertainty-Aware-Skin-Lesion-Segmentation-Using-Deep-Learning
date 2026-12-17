@@ -1,0 +1,26 @@
+Batch_Number,Batch_Size,Image_Shape,Mask_Shape,Image_Dtype,Mask_Dtype,Image_Valid,Mask_Valid,Geometry_Valid,Finite_Values,Binary_Mask_Valid,Status
+1,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+2,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+3,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+4,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+5,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+6,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+7,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+8,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+9,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+10,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+11,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+12,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+13,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+14,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+15,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+16,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+17,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+18,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+19,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+20,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+21,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+22,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+23,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+24,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+25,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS

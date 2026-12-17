@@ -1,0 +1,23 @@
+{
+    "phase": "5.5.8",
+    "analysis": "DataLoader Execution Efficiency",
+    "source_phase": "5.5.7",
+    "dataset_samples": 2594,
+    "processed_batches": 649,
+    "batch_size": 4,
+    "execution_seconds": 160.558,
+    "execution_minutes": 2.676,
+    "samples_per_second": 16.1562,
+    "batches_per_second": 4.0422,
+    "seconds_per_sample": 0.0619,
+    "seconds_per_batch": 0.2474,
+    "processing_failures": 0,
+    "source_audit_directory_exists": true,
+    "source_artifacts": [
+        "PHASE_5_5_7_DATALOADER_FULL_AUDIT.csv",
+        "PHASE_5_5_7_FAILURE_LOG.csv",
+        "PHASE_5_5_7_SUMMARY.json"
+    ],
+    "dataloader_rerun_performed": false,
+    "model_training_performed": false
+}

@@ -1,0 +1,10 @@
+Audit_Check,Status
+training_record_count,PASS
+training_duplicate_ids,PASS
+preprocessing_duplicate_ids,PASS
+preprocessing_id_matching,PASS
+preprocessing_status,PASS
+processed_images_exist,PASS
+processed_masks_exist,PASS
+image_path_uniqueness,PASS
+mask_path_uniqueness,PASS

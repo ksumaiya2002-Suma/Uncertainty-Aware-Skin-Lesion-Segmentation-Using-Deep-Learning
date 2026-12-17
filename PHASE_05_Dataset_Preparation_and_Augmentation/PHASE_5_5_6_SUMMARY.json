@@ -1,0 +1,18 @@
+{
+    "phase": "5.5.6",
+    "dataset_records": 2594,
+    "batch_size": 4,
+    "expected_total_batches": 649,
+    "batches_validated": 3,
+    "samples_validated": 12,
+    "image_shape_checks_passed": 3,
+    "mask_shape_checks_passed": 3,
+    "dtype_checks_passed": 3,
+    "geometry_checks_passed": 3,
+    "binary_mask_checks_passed": 3,
+    "processing_failures": 0,
+    "num_workers": 0,
+    "cuda_available": false,
+    "overall_status": "PASS",
+    "validation_scope": "First three DataLoader batches only"
+}

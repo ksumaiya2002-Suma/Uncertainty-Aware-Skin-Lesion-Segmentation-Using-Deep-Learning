@@ -1,0 +1,88 @@
+{
+    "project": "Uncertainty-Aware Skin-Lesion Segmentation Using Deep Learning",
+    "phase": "5.4.3",
+    "configuration_name": "initial_training_augmentation_policy",
+    "albumentations_version": "2.0.8",
+    "geometric_augmentations": [
+        {
+            "name": "HorizontalFlip",
+            "probability": 0.5
+        },
+        {
+            "name": "VerticalFlip",
+            "probability": 0.5
+        },
+        {
+            "name": "RandomRotate90",
+            "probability": 0.5
+        },
+        {
+            "name": "Rotate",
+            "limit_degrees": [
+                -15,
+                15
+            ],
+            "probability": 0.3,
+            "image_interpolation": "INTER_LINEAR",
+            "mask_interpolation": "INTER_NEAREST",
+            "border_mode": "BORDER_CONSTANT",
+            "image_fill": 0,
+            "mask_fill": 0
+        }
+    ],
+    "photometric_augmentations": [
+        {
+            "name": "RandomBrightnessContrast",
+            "brightness_limit": 0.1,
+            "contrast_limit": 0.1,
+            "probability": 0.3
+        },
+        {
+            "name": "HueSaturationValue",
+            "hue_shift_limit": 5,
+            "saturation_shift_limit": 8,
+            "value_shift_limit": 8,
+            "probability": 0.2
+        },
+        {
+            "name": "GaussNoise",
+            "std_range": [
+                0.01,
+                0.03
+            ],
+            "mean_range": [
+                0.0,
+                0.0
+            ],
+            "probability": 0.15
+        },
+        {
+            "name": "GaussianBlur",
+            "blur_limit": [
+                3,
+                3
+            ],
+            "probability": 0.1
+        }
+    ],
+    "mask_handling": {
+        "geometric_transformations": "synchronized_with_image",
+        "photometric_transformations": "not_applied_to_mask",
+        "interpolation": "nearest_neighbor",
+        "mask_values": [
+            0,
+            255
+        ]
+    },
+    "dataset_policy": {
+        "training": "random_augmentation_enabled",
+        "validation": "no_random_augmentation",
+        "test": "no_random_augmentation"
+    },
+    "execution_scope": {
+        "dataset_images_loaded": false,
+        "dataset_masks_loaded": false,
+        "augmentation_applied": false,
+        "model_training_performed": false
+    }
+}

@@ -1,0 +1,6 @@
+Audit_Check,Expected,Actual,Status
+Training record count,2594,2594,PASS
+Validation record count,100,100,PASS
+Training processing failures,0,0,PASS
+Validation processing failures,0,0,PASS
+Training-validation ID separation,0,0,PASS

@@ -1,0 +1,9 @@
+Image_ID,Original_Geometry,Original_Binary_Mask,Training_Synchronized_Geometry,Training_Binary_Mask,Validation_Identity,Test_Identity,Overall_Status
+ISIC_0000232,True,True,True,True,True,True,PASS
+ISIC_0014724,True,True,True,True,True,True,PASS
+ISIC_0013637,True,True,True,True,True,True,PASS
+ISIC_0015013,True,True,True,True,True,True,PASS
+ISIC_0013461,True,True,True,True,True,True,PASS
+ISIC_0010060,True,True,True,True,True,True,PASS
+ISIC_0012741,True,True,True,True,True,True,PASS
+ISIC_0013223,True,True,True,True,True,True,PASS

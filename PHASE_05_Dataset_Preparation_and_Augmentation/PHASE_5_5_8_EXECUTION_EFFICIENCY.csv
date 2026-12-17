@@ -1,0 +1,2 @@
+phase,analysis,source_phase,dataset_samples,processed_batches,batch_size,execution_seconds,execution_minutes,samples_per_second,batches_per_second,seconds_per_sample,seconds_per_batch,processing_failures,source_audit_directory_exists,source_artifacts,dataloader_rerun_performed,model_training_performed
+5.5.8,DataLoader Execution Efficiency,5.5.7,2594,649,4,160.558,2.676,16.1562,4.0422,0.0619,0.2474,0,True,"['PHASE_5_5_7_DATALOADER_FULL_AUDIT.csv', 'PHASE_5_5_7_FAILURE_LOG.csv', 'PHASE_5_5_7_SUMMARY.json']",False,False

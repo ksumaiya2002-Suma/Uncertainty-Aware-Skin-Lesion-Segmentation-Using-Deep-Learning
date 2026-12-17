@@ -1,0 +1,7 @@
+Image_ID,Original_Geometry_Match,Augmented_Geometry_Match,Binary_Mask_Integrity,Augmentation_Success
+ISIC_0000232,True,True,True,True
+ISIC_0014724,True,True,True,True
+ISIC_0013637,True,True,True,True
+ISIC_0015013,True,True,True,True
+ISIC_0013461,True,True,True,True
+ISIC_0010060,True,True,True,True

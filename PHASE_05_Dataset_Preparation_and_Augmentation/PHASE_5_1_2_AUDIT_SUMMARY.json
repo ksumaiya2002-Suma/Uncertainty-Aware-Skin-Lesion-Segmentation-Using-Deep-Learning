@@ -1,0 +1,23 @@
+{
+    "metadata_file": "ISIC2018_Task3_Training_LesionGroupings.csv",
+    "metadata_rows": 10015,
+    "metadata_columns": [
+        "image",
+        "lesion_id",
+        "diagnosis_confirm_type",
+        "Normalized_Image_ID"
+    ],
+    "image_id_column": "image",
+    "lesion_grouping_column": "lesion_id",
+    "patient_grouping_column": null,
+    "valid_metadata_ids": 10015,
+    "invalid_metadata_ids": 0,
+    "duplicate_image_id_rows": 0,
+    "training_archive_ids": 2594,
+    "matched_ids": 0,
+    "training_ids_missing_from_metadata": 2594,
+    "metadata_ids_not_in_training": 10015,
+    "lesion_grouping_available": true,
+    "unique_lesion_groups": 7470,
+    "patient_grouping_available": false
+}

@@ -1,0 +1,2 @@
+Expected_Masks,Successfully_Analysed,Failed_Masks,Unique_Image_IDs,Total_Pixels,Foreground_Pixels,Background_Pixels,Foreground_Percentage,Background_Percentage,Background_to_Foreground_Ratio
+100,100,0,100,26214400,5223860,20990540,19.927444458007812,80.07255554199219,4.018204928922291

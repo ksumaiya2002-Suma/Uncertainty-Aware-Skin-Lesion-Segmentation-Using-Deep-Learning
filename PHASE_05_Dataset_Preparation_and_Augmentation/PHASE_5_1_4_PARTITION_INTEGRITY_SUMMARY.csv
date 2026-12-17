@@ -1,0 +1,4 @@
+partition,images,masks,matched_pairs,missing_masks,unmatched_masks,duplicate_image_ids,duplicate_mask_ids,invalid_image_names,invalid_mask_names
+TRAIN,2594,2594.0,2594.0,0.0,0.0,0,0.0,0,0.0
+VALIDATION,100,100.0,100.0,0.0,0.0,0,0.0,0,0.0
+TEST,1000,,,,,0,,0,

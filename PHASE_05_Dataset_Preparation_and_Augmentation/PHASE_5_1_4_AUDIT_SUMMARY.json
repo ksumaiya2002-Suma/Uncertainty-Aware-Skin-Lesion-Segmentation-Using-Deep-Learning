@@ -1,0 +1,17 @@
+{
+    "training_images": 2594,
+    "training_masks": 2594,
+    "training_matched_pairs": 2594,
+    "validation_images": 100,
+    "validation_masks": 100,
+    "validation_matched_pairs": 100,
+    "test_images": 1000,
+    "test_ground_truth_available": false,
+    "labeled_manifest_records": 2694,
+    "test_manifest_records": 1000,
+    "pairing_pass": true,
+    "test_image_integrity_pass": true,
+    "cross_partition_overlap_pass": true,
+    "expected_counts_pass": true,
+    "overall_status": "PASS"
+}

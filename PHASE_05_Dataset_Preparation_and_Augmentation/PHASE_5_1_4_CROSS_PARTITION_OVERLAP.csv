@@ -1,0 +1,4 @@
+partition_1,partition_2,image_id_overlap
+TRAIN,VALIDATION,0
+TRAIN,TEST,0
+VALIDATION,TEST,0

@@ -1,0 +1,11 @@
+Validation,Passed_Samples,Expected_Samples,Status
+Image_Loading,32,32,PASS
+Mask_Loading,32,32,PASS
+Original_Geometry,32,32,PASS
+Original_Binary_Mask,32,32,PASS
+Pipeline_Execution,32,32,PASS
+Augmented_Geometry,32,32,PASS
+Augmented_Binary_Mask,32,32,PASS
+Image_Reproducibility,32,32,PASS
+Mask_Reproducibility,32,32,PASS
+Photometric_Mask_Preservation,32,32,PASS

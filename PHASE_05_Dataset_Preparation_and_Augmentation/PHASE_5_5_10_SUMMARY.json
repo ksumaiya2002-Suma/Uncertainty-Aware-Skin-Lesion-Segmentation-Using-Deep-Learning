@@ -1,0 +1,19 @@
+{
+    "phase": "5.5.10",
+    "expected_samples": 100,
+    "processed_samples": 100,
+    "unique_samples": 100,
+    "duplicate_samples": 0,
+    "missing_samples": 0,
+    "unexpected_samples": 0,
+    "expected_batches": 25,
+    "processed_batches": 25,
+    "processing_failures": 0,
+    "image_shape_checks": 25,
+    "mask_shape_checks": 25,
+    "geometry_checks": 25,
+    "finite_tensor_checks": 25,
+    "binary_mask_checks": 25,
+    "execution_seconds": 40.679,
+    "overall_status": "PASS"
+}

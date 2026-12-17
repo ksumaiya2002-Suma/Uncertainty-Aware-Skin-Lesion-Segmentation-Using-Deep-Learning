@@ -1,0 +1,15 @@
+{
+    "phase": "5.4.7.4",
+    "albumentations_version": "2.0.8",
+    "opencv_version": "4.14.0",
+    "random_seed": 42,
+    "requested_samples": 32,
+    "successful_samples": 32,
+    "processing_failures": 0,
+    "geometric_transforms": 4,
+    "photometric_transforms": 4,
+    "mean_absolute_intensity_change": 0.030639374628663063,
+    "mean_absolute_lesion_area_change": 0.014662742614746094,
+    "original_data_modified": false,
+    "model_training_performed": false
+}

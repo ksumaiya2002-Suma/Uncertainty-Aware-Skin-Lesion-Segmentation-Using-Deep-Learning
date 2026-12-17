@@ -1,0 +1,15 @@
+Audit_Check,Observed_Result,Status
+Validation manifest records,100/100,PASS
+Unique validation image IDs,100/100,PASS
+Dataset construction,100/100,PASS
+DataLoader batch size,4,PASS
+Expected batch count,25,PASS
+Actual batch count,25,PASS
+Image tensor shape,"(4, 3, 512, 512)",PASS
+Mask tensor shape,"(4, 1, 512, 512)",PASS
+Image tensor dtype,torch.float32,PASS
+Mask tensor dtype,torch.float32,PASS
+Finite image tensor values,Verified,PASS
+Finite mask tensor values,Verified,PASS
+Mask value range,"[0, 1]",PASS
+First batch image IDs,4,PASS

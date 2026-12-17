@@ -1,0 +1,12 @@
+{
+    "total_records": 3694,
+    "unique_image_ids": 3694,
+    "training_records": 2594,
+    "validation_records": 100,
+    "test_records": 1000,
+    "test_ground_truth_references": 0,
+    "duplicate_image_ids": 0,
+    "cross_partition_overlap_pass": true,
+    "archive_references_pass": true,
+    "overall_status": "PASS"
+}

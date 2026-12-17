@@ -1,0 +1,16 @@
+Audit_Check,Status,Details
+Training record count,PASS,"Expected=2594, Actual=2594"
+Validation record count,PASS,"Expected=100, Actual=100"
+Partition record count,PASS,"Expected=3694, Actual=3694"
+Partition ID uniqueness,PASS,"Records=3694, Unique=3694"
+Training ID uniqueness,PASS,"Records=2594, Unique=2594"
+Validation ID uniqueness,PASS,"Records=100, Unique=100"
+Partition counts,PASS,"{'TRAIN': 2594, 'VALIDATION': 100, 'TEST': 1000}"
+Training manifest matching,PASS,Unmatched IDs=0
+Validation manifest matching,PASS,Unmatched IDs=0
+Training-validation separation,PASS,Overlapping IDs=0
+Training-test separation,PASS,Overlapping IDs=0
+Validation-test separation,PASS,Overlapping IDs=0
+Test image count,PASS,"Expected=1000, Actual=1000"
+Test image ID uniqueness,PASS,"Records=1000, Unique=1000"
+Test archive and partition matching,PASS,Unmatched IDs=0

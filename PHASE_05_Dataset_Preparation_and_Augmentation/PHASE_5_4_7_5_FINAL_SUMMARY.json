@@ -1,0 +1,30 @@
+{
+    "phase": "5.4.7.5",
+    "albumentations_version": "2.0.8",
+    "opencv_version": "5.0.0",
+    "random_seed": 42,
+    "manifest_records": 2594,
+    "requested_samples": 32,
+    "successful_samples": 32,
+    "processing_failures": 0,
+    "geometric_transforms": 4,
+    "photometric_transforms": 4,
+    "total_transforms": 8,
+    "validation_summary": {
+        "Image_Loading": 32,
+        "Mask_Loading": 32,
+        "Original_Geometry": 32,
+        "Original_Binary_Mask": 32,
+        "Pipeline_Execution": 32,
+        "Augmented_Geometry": 32,
+        "Augmented_Binary_Mask": 32,
+        "Image_Reproducibility": 32,
+        "Mask_Reproducibility": 32,
+        "Photometric_Mask_Preservation": 32
+    },
+    "dataset_policy_fields_present": true,
+    "original_data_modified": false,
+    "augmented_dataset_generated": false,
+    "model_training_performed": false,
+    "overall_status": "PASS"
+}

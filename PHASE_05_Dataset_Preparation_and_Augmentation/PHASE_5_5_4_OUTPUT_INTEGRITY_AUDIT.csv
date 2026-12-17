@@ -1,0 +1,13 @@
+Image_ID,Status,Original_Image_Shape,Original_Mask_Shape,Augmented_Image_Shape,Augmented_Mask_Shape,Original_Image_Dtype,Original_Mask_Dtype,Augmented_Image_Dtype,Augmented_Mask_Dtype,Geometry_Valid,Binary_Mask_Valid,Image_Input_Unchanged,Mask_Input_Unchanged
+ISIC_0000232,PASS,"(512, 512, 3)","(512, 512)","(512, 512, 3)","(512, 512)",uint8,uint8,uint8,uint8,True,True,True,True
+ISIC_0014724,PASS,"(512, 512, 3)","(512, 512)","(512, 512, 3)","(512, 512)",uint8,uint8,uint8,uint8,True,True,True,True
+ISIC_0013637,PASS,"(512, 512, 3)","(512, 512)","(512, 512, 3)","(512, 512)",uint8,uint8,uint8,uint8,True,True,True,True
+ISIC_0015013,PASS,"(512, 512, 3)","(512, 512)","(512, 512, 3)","(512, 512)",uint8,uint8,uint8,uint8,True,True,True,True
+ISIC_0013461,PASS,"(512, 512, 3)","(512, 512)","(512, 512, 3)","(512, 512)",uint8,uint8,uint8,uint8,True,True,True,True
+ISIC_0010060,PASS,"(512, 512, 3)","(512, 512)","(512, 512, 3)","(512, 512)",uint8,uint8,uint8,uint8,True,True,True,True
+ISIC_0012741,PASS,"(512, 512, 3)","(512, 512)","(512, 512, 3)","(512, 512)",uint8,uint8,uint8,uint8,True,True,True,True
+ISIC_0013223,PASS,"(512, 512, 3)","(512, 512)","(512, 512, 3)","(512, 512)",uint8,uint8,uint8,uint8,True,True,True,True
+ISIC_0010063,PASS,"(512, 512, 3)","(512, 512)","(512, 512, 3)","(512, 512)",uint8,uint8,uint8,uint8,True,True,True,True
+ISIC_0012445,PASS,"(512, 512, 3)","(512, 512)","(512, 512, 3)","(512, 512)",uint8,uint8,uint8,uint8,True,True,True,True
+ISIC_0001181,PASS,"(512, 512, 3)","(512, 512)","(512, 512, 3)","(512, 512)",uint8,uint8,uint8,uint8,True,True,True,True
+ISIC_0012489,PASS,"(512, 512, 3)","(512, 512)","(512, 512, 3)","(512, 512)",uint8,uint8,uint8,uint8,True,True,True,True

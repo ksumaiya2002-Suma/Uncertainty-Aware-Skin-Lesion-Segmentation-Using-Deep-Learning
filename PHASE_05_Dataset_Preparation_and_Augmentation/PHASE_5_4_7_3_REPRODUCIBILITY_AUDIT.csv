@@ -1,0 +1,7 @@
+Image_ID,Image_Reproducible,Mask_Reproducible,Geometry_Valid,Binary_Mask_Valid,Overall_Status
+ISIC_0000232,True,True,True,True,PASS
+ISIC_0014724,True,True,True,True,PASS
+ISIC_0013637,True,True,True,True,PASS
+ISIC_0015013,True,True,True,True,PASS
+ISIC_0013461,True,True,True,True,PASS
+ISIC_0010060,True,True,True,True,PASS

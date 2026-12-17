@@ -1,0 +1,9 @@
+Image_ID,Status,Image_Tensor_Shape,Mask_Tensor_Shape,Image_Dtype,Mask_Dtype,Image_Finite,Mask_Finite,Mask_Binary,Geometry_Consistent
+ISIC_0000232,PASS,"(3, 512, 512)","(1, 512, 512)",torch.float32,torch.float32,True,True,True,True
+ISIC_0014724,PASS,"(3, 512, 512)","(1, 512, 512)",torch.float32,torch.float32,True,True,True,True
+ISIC_0013637,PASS,"(3, 512, 512)","(1, 512, 512)",torch.float32,torch.float32,True,True,True,True
+ISIC_0015013,PASS,"(3, 512, 512)","(1, 512, 512)",torch.float32,torch.float32,True,True,True,True
+ISIC_0013461,PASS,"(3, 512, 512)","(1, 512, 512)",torch.float32,torch.float32,True,True,True,True
+ISIC_0010060,PASS,"(3, 512, 512)","(1, 512, 512)",torch.float32,torch.float32,True,True,True,True
+ISIC_0012741,PASS,"(3, 512, 512)","(1, 512, 512)",torch.float32,torch.float32,True,True,True,True
+ISIC_0013223,PASS,"(3, 512, 512)","(1, 512, 512)",torch.float32,torch.float32,True,True,True,True

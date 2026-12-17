@@ -1,0 +1,6 @@
+Reference_Type,Archive_Path,Exists
+Image_Archive,/content/drive/MyDrive/SKIN_LESION_PROJECT/01_TRAINING_DATA /ISIC2018_Task1-2_Training_Input /ISIC2018_Task1-2_Training_Input.zip,True
+Image_Archive,/content/drive/MyDrive/SKIN_LESION_PROJECT/02_VALIDATION_DATA/ISIC2018_Task1-2_Validation_Input/ISIC2018_Task1-2_Validation_Input.zip,True
+Image_Archive,/content/drive/MyDrive/SKIN_LESION_PROJECT/03_OFFICIAL_TEST_AND_METADATA/ISIC2018_Task1-2_Test_Input.zip,True
+Mask_Archive,/content/drive/MyDrive/SKIN_LESION_PROJECT/01_TRAINING_DATA /ISIC2018_Task1_Training_GroundTruth /ISIC2018_Task1_Training_GroundTruth.zip,True
+Mask_Archive,/content/drive/MyDrive/SKIN_LESION_PROJECT/02_VALIDATION_DATA/ISIC2018_Task1_Validation_GroundTruth/ISIC2018_Task1_Validation_GroundTruth.zip,True

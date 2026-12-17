@@ -1,0 +1,8 @@
+Audit_Check,Status
+Validation sample coverage,PASS
+Expected batch count,PASS
+Image and mask shape validation,PASS
+Image-mask geometry,PASS
+Binary mask integrity,PASS
+Finite tensor values,PASS
+Image ID validation,PASS

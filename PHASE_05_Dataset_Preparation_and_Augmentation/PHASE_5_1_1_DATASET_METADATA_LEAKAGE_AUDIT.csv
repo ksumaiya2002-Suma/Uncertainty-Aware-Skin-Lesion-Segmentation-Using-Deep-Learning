@@ -1,0 +1,15 @@
+Audit_Metric,Value
+Training_Manifest_Records,2594
+Training_Unique_IDs,2594
+Training_Duplicate_IDs,0
+Training_Image_IDs,2594
+Training_Mask_IDs,2594
+Training_Images_Without_Masks,0
+Training_Masks_Without_Images,0
+Validation_Image_IDs,100
+Validation_Mask_IDs,100
+Validation_Images_Without_Masks,0
+Validation_Masks_Without_Images,0
+Training_Validation_ID_Overlap,0
+Potential_Grouping_Columns,0
+Possible_Metadata_Files,1

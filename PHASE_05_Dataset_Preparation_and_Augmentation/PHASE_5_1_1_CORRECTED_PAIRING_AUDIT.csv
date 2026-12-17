@@ -1,0 +1,3 @@
+dataset,images,masks,matched_ids,images_without_masks,masks_without_images
+TRAIN,2594,2594,2594,0,0
+VALIDATION,100,100,100,0,0

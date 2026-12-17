@@ -1,0 +1,4 @@
+Batch_Index,Batch_Size,Image_Shape,Mask_Shape,Image_Dtype,Mask_Dtype,Image_Shape_Pass,Mask_Shape_Pass,Dtype_Pass,Geometry_Pass,Binary_Mask_Pass,Status
+1,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+2,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS
+3,4,"(4, 3, 512, 512)","(4, 1, 512, 512)",torch.float32,torch.float32,True,True,True,True,True,PASS

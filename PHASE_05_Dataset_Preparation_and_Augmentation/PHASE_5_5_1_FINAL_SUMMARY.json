@@ -1,0 +1,19 @@
+{
+    "phase": "5.5.1",
+    "albumentations_version": "2.0.8",
+    "random_seed": 42,
+    "manifest_records": 2594,
+    "requested_samples": 8,
+    "successfully_validated": 8,
+    "processing_failures": 0,
+    "geometric_transforms": 4,
+    "photometric_transforms": 4,
+    "total_transforms": 8,
+    "module_created": true,
+    "training_random_augmentation": true,
+    "validation_random_augmentation": false,
+    "test_random_augmentation": false,
+    "original_data_modified": false,
+    "model_training_performed": false,
+    "overall_status": "PASS"
+}

@@ -1,0 +1,13 @@
+Image_ID,Same_Seed_Image_Identical,Same_Seed_Mask_Identical,Different_Seed_Image_Changed,Different_Seed_Mask_Changed,Image_Mean_Absolute_Difference,Mask_Different_Pixels,Geometry_Valid,Binary_Mask_Valid,Processing_Status
+ISIC_0000232,True,True,True,True,47.528629302978516,15222,True,True,PASS
+ISIC_0014724,True,True,True,True,40.228179931640625,29074,True,True,PASS
+ISIC_0013637,True,True,True,True,11.5266695022583,2823,True,True,PASS
+ISIC_0015013,True,True,True,True,25.304296493530273,61543,True,True,PASS
+ISIC_0013461,True,True,True,False,3.7156550884246826,0,True,True,PASS
+ISIC_0010060,True,True,True,True,20.014249801635742,436,True,True,PASS
+ISIC_0012741,True,True,True,True,12.367186546325684,1659,True,True,PASS
+ISIC_0013223,True,True,True,False,26.06105613708496,0,True,True,PASS
+ISIC_0010063,True,True,True,True,45.740264892578125,59765,True,True,PASS
+ISIC_0012445,True,True,True,False,20.073240280151367,0,True,True,PASS
+ISIC_0001181,True,True,True,True,8.28377914428711,745,True,True,PASS
+ISIC_0012489,True,True,True,True,20.424673080444336,17950,True,True,PASS

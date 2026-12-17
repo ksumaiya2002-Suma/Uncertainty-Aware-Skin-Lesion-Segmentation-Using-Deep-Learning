@@ -1,0 +1,12 @@
+Metric,Value
+Training masks analyzed,2594.0
+Total pixels,680001536.0
+Foreground pixels,104099275.0
+Background pixels,575902261.0
+Foreground percentage,15.30868233215285
+Background percentage,84.69131766784716
+Background-to-foreground ratio,5.532240844136522
+Mean lesion area percentage,15.30868233215285
+Median lesion area percentage,9.80377197265625
+Minimum lesion area percentage,0.19683837890625
+Maximum lesion area percentage,74.05548095703125
