@@ -1,12 +1,24 @@
 # Phase 01: Environment and Dataset Verification
 
-This phase contains the original environment setup and dataset verification records for the DERMA-AI research project.
+## Overview
+This phase establishes the research environment and verifies the dataset used in the DERMA-AI skin-lesion segmentation project.
 
-## Scope
-- Environment verification
-- Dataset structure inspection
-- Dataset integrity checks
-- Dataset verification reports
+## Objectives
+- Verify the computational environment.
+- Inspect the dataset structure.
+- Check dataset integrity and availability.
+- Document dataset verification findings.
 
-## Project
-DERMA-AI: Uncertainty-Aware Skin-Lesion Segmentation Using Deep Learning
+## Project Information
+**Project:** DERMA-AI: Uncertainty-Aware Skin-Lesion Segmentation Using Deep Learning
+
+**Dataset:** ISIC 2018
+
+## Deliverables
+- `PHASE_1_DATASET_VERIFICATION_REPORT.txt`
+
+## Verification
+The original dataset verification report is included in this folder. All findings should be interpreted from the original report.
+
+## Note
+This folder contains original project records. No unverified results or fabricated metrics have been added.
