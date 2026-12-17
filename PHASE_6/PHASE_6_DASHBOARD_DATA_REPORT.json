@@ -1,0 +1,33 @@
+{
+    "dashboard": "Phase 6 Interactive Research Dashboard",
+    "dataset": "ISIC 2018 Task 1",
+    "model": "Baseline U-Net",
+    "completed_epochs": 2,
+    "target_epochs": 30,
+    "remaining_epochs": 28,
+    "latest_checkpoint_epoch": 2,
+    "best_checkpoint_epoch": 2,
+    "history": [
+        {
+            "epoch": 1,
+            "train_loss": 0.508539625379611,
+            "validation_loss": 0.4164906680583954,
+            "dice_score": 0.7160371802148168,
+            "iou_score": 0.5576775037260185,
+            "learning_rate": 0.0001,
+            "epoch_duration_seconds": 2323.8876242637634
+        },
+        {
+            "epoch": 2,
+            "train_loss": 0.3811164297272632,
+            "validation_loss": 0.3246586555242538,
+            "dice_score": 0.7743941326245409,
+            "iou_score": 0.631845973683897,
+            "learning_rate": 0.0001,
+            "epoch_duration_seconds": 2492.371198415756
+        }
+    ],
+    "source": "Verified CSV training history",
+    "training_performed": false,
+    "checkpoint_modified": false
+}
