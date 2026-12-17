@@ -1,0 +1,5 @@
+decoder,upsample_layer,upsample_shape,expected_skip_channels,upsampled_channels,expected_concat_channels,actual_concat_shape,spatial_size,upsample_shape_valid,concatenation_shape_valid
+dec4,up4,"[1, 256, 64, 64]",256,256,512,"[1, 512, 64, 64]",64,True,True
+dec3,up3,"[1, 128, 128, 128]",128,128,256,"[1, 256, 128, 128]",128,True,True
+dec2,up2,"[1, 64, 256, 256]",64,64,128,"[1, 128, 256, 256]",256,True,True
+dec1,up1,"[1, 32, 512, 512]",32,32,64,"[1, 64, 512, 512]",512,True,True

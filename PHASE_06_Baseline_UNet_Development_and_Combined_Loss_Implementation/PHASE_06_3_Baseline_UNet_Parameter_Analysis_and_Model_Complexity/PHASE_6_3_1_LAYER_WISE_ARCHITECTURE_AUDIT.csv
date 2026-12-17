@@ -1,0 +1,79 @@
+layer_name,layer_type,parameters,trainable,input_channels,output_channels,kernel_size,stride
+enc1,ConvBlock,0,False,,,,
+enc1.block,Sequential,0,False,,,,
+enc1.block.0,Conv2d,864,True,3,32,"(3, 3)","(1, 1)"
+enc1.block.1,BatchNorm2d,64,True,,,,
+enc1.block.2,ReLU,0,False,,,,
+enc1.block.3,Conv2d,9216,True,32,32,"(3, 3)","(1, 1)"
+enc1.block.4,BatchNorm2d,64,True,,,,
+enc1.block.5,ReLU,0,False,,,,
+enc2,ConvBlock,0,False,,,,
+enc2.block,Sequential,0,False,,,,
+enc2.block.0,Conv2d,18432,True,32,64,"(3, 3)","(1, 1)"
+enc2.block.1,BatchNorm2d,128,True,,,,
+enc2.block.2,ReLU,0,False,,,,
+enc2.block.3,Conv2d,36864,True,64,64,"(3, 3)","(1, 1)"
+enc2.block.4,BatchNorm2d,128,True,,,,
+enc2.block.5,ReLU,0,False,,,,
+enc3,ConvBlock,0,False,,,,
+enc3.block,Sequential,0,False,,,,
+enc3.block.0,Conv2d,73728,True,64,128,"(3, 3)","(1, 1)"
+enc3.block.1,BatchNorm2d,256,True,,,,
+enc3.block.2,ReLU,0,False,,,,
+enc3.block.3,Conv2d,147456,True,128,128,"(3, 3)","(1, 1)"
+enc3.block.4,BatchNorm2d,256,True,,,,
+enc3.block.5,ReLU,0,False,,,,
+enc4,ConvBlock,0,False,,,,
+enc4.block,Sequential,0,False,,,,
+enc4.block.0,Conv2d,294912,True,128,256,"(3, 3)","(1, 1)"
+enc4.block.1,BatchNorm2d,512,True,,,,
+enc4.block.2,ReLU,0,False,,,,
+enc4.block.3,Conv2d,589824,True,256,256,"(3, 3)","(1, 1)"
+enc4.block.4,BatchNorm2d,512,True,,,,
+enc4.block.5,ReLU,0,False,,,,
+pool,MaxPool2d,0,False,,,2,2
+bottleneck,ConvBlock,0,False,,,,
+bottleneck.block,Sequential,0,False,,,,
+bottleneck.block.0,Conv2d,1179648,True,256,512,"(3, 3)","(1, 1)"
+bottleneck.block.1,BatchNorm2d,1024,True,,,,
+bottleneck.block.2,ReLU,0,False,,,,
+bottleneck.block.3,Conv2d,2359296,True,512,512,"(3, 3)","(1, 1)"
+bottleneck.block.4,BatchNorm2d,1024,True,,,,
+bottleneck.block.5,ReLU,0,False,,,,
+up4,ConvTranspose2d,524544,True,512,256,"(2, 2)","(2, 2)"
+dec4,ConvBlock,0,False,,,,
+dec4.block,Sequential,0,False,,,,
+dec4.block.0,Conv2d,1179648,True,512,256,"(3, 3)","(1, 1)"
+dec4.block.1,BatchNorm2d,512,True,,,,
+dec4.block.2,ReLU,0,False,,,,
+dec4.block.3,Conv2d,589824,True,256,256,"(3, 3)","(1, 1)"
+dec4.block.4,BatchNorm2d,512,True,,,,
+dec4.block.5,ReLU,0,False,,,,
+up3,ConvTranspose2d,131200,True,256,128,"(2, 2)","(2, 2)"
+dec3,ConvBlock,0,False,,,,
+dec3.block,Sequential,0,False,,,,
+dec3.block.0,Conv2d,294912,True,256,128,"(3, 3)","(1, 1)"
+dec3.block.1,BatchNorm2d,256,True,,,,
+dec3.block.2,ReLU,0,False,,,,
+dec3.block.3,Conv2d,147456,True,128,128,"(3, 3)","(1, 1)"
+dec3.block.4,BatchNorm2d,256,True,,,,
+dec3.block.5,ReLU,0,False,,,,
+up2,ConvTranspose2d,32832,True,128,64,"(2, 2)","(2, 2)"
+dec2,ConvBlock,0,False,,,,
+dec2.block,Sequential,0,False,,,,
+dec2.block.0,Conv2d,73728,True,128,64,"(3, 3)","(1, 1)"
+dec2.block.1,BatchNorm2d,128,True,,,,
+dec2.block.2,ReLU,0,False,,,,
+dec2.block.3,Conv2d,36864,True,64,64,"(3, 3)","(1, 1)"
+dec2.block.4,BatchNorm2d,128,True,,,,
+dec2.block.5,ReLU,0,False,,,,
+up1,ConvTranspose2d,8224,True,64,32,"(2, 2)","(2, 2)"
+dec1,ConvBlock,0,False,,,,
+dec1.block,Sequential,0,False,,,,
+dec1.block.0,Conv2d,18432,True,64,32,"(3, 3)","(1, 1)"
+dec1.block.1,BatchNorm2d,64,True,,,,
+dec1.block.2,ReLU,0,False,,,,
+dec1.block.3,Conv2d,9216,True,32,32,"(3, 3)","(1, 1)"
+dec1.block.4,BatchNorm2d,64,True,,,,
+dec1.block.5,ReLU,0,False,,,,
+final_conv,Conv2d,33,True,32,1,"(1, 1)","(1, 1)"

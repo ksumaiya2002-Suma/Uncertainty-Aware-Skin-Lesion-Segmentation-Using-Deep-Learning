@@ -1,0 +1,102 @@
+{
+    "phase": "6.3.3",
+    "phase_name": "Skip Connection and Channel Concatenation Audit",
+    "device": "cpu",
+    "input_shape": [
+        1,
+        3,
+        512,
+        512
+    ],
+    "output_shape": [
+        1,
+        1,
+        512,
+        512
+    ],
+    "decoder_audits": [
+        {
+            "decoder": "dec4",
+            "upsample_layer": "up4",
+            "upsample_shape": "[1, 256, 64, 64]",
+            "expected_skip_channels": 256,
+            "upsampled_channels": 256,
+            "expected_concat_channels": 512,
+            "actual_concat_shape": "[1, 512, 64, 64]",
+            "spatial_size": 64,
+            "upsample_shape_valid": true,
+            "concatenation_shape_valid": true
+        },
+        {
+            "decoder": "dec3",
+            "upsample_layer": "up3",
+            "upsample_shape": "[1, 128, 128, 128]",
+            "expected_skip_channels": 128,
+            "upsampled_channels": 128,
+            "expected_concat_channels": 256,
+            "actual_concat_shape": "[1, 256, 128, 128]",
+            "spatial_size": 128,
+            "upsample_shape_valid": true,
+            "concatenation_shape_valid": true
+        },
+        {
+            "decoder": "dec2",
+            "upsample_layer": "up2",
+            "upsample_shape": "[1, 64, 256, 256]",
+            "expected_skip_channels": 64,
+            "upsampled_channels": 64,
+            "expected_concat_channels": 128,
+            "actual_concat_shape": "[1, 128, 256, 256]",
+            "spatial_size": 256,
+            "upsample_shape_valid": true,
+            "concatenation_shape_valid": true
+        },
+        {
+            "decoder": "dec1",
+            "upsample_layer": "up1",
+            "upsample_shape": "[1, 32, 512, 512]",
+            "expected_skip_channels": 32,
+            "upsampled_channels": 32,
+            "expected_concat_channels": 64,
+            "actual_concat_shape": "[1, 64, 512, 512]",
+            "spatial_size": 512,
+            "upsample_shape_valid": true,
+            "concatenation_shape_valid": true
+        }
+    ],
+    "validation_checks": {
+        "dec4 upsample captured": true,
+        "dec4 concatenation captured": true,
+        "dec4 upsample shape valid": true,
+        "dec4 concatenated channels valid": true,
+        "dec4 upsample finite": true,
+        "dec4 concatenated tensor finite": true,
+        "dec3 upsample captured": true,
+        "dec3 concatenation captured": true,
+        "dec3 upsample shape valid": true,
+        "dec3 concatenated channels valid": true,
+        "dec3 upsample finite": true,
+        "dec3 concatenated tensor finite": true,
+        "dec2 upsample captured": true,
+        "dec2 concatenation captured": true,
+        "dec2 upsample shape valid": true,
+        "dec2 concatenated channels valid": true,
+        "dec2 upsample finite": true,
+        "dec2 concatenated tensor finite": true,
+        "dec1 upsample captured": true,
+        "dec1 concatenation captured": true,
+        "dec1 upsample shape valid": true,
+        "dec1 concatenated channels valid": true,
+        "dec1 upsample finite": true,
+        "dec1 concatenated tensor finite": true,
+        "Final output shape valid": true,
+        "Model evaluation mode": true,
+        "Final output finite": true
+    },
+    "total_checks": 27,
+    "passed": 27,
+    "failed": 0,
+    "model_training_performed": false,
+    "optimizer_updates_performed": false,
+    "overall_status": "PASS"
+}
