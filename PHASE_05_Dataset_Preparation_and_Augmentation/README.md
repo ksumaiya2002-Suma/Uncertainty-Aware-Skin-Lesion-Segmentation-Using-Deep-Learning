@@ -1,45 +1,69 @@
 # Phase 05: Dataset Preparation and Augmentation
 
 ## Overview
-This phase focuses on preparing the skin-lesion image dataset for deep learning experiments, including dataset organization, augmentation, and data loading.
+
+Phase 05 focuses on preparing and validating the skin-lesion image dataset for deep-learning experiments. This phase covers dataset organization, image-mask pairing, data partition verification, augmentation, and DataLoader validation.
+
+The objective is to establish a consistent and reproducible data preparation pipeline for subsequent model development and training.
 
 ## Objectives
-- Prepare image and mask pairs for model training.
-- Organize the dataset for training and validation.
-- Implement image augmentation procedures.
+
+- Organize image and segmentation-mask references.
+- Verify image-mask correspondence and metadata consistency.
+- Validate training, validation, and test dataset partitions.
+- Analyze lesion size and pixel-class distributions.
+- Implement synchronized image-mask augmentation.
 - Develop dataset loading utilities.
-- Verify image-mask consistency during data loading.
+- Perform DataLoader and tensor integrity checks.
+- Maintain audit records and validation summaries.
 
-## Preparation Components
+## Main Components
 
-### 1. Dataset Preparation
-- Image and mask pair organization
-- Dataset structure preparation
-- Dataset integrity checks
+### 1. Dataset Verification
+- Metadata and image-ID matching audits.
+- Image-mask pairing verification.
+- Dataset partition integrity checks.
+- Dataset retrieval and integrity reports.
 
-### 2. Data Augmentation
-- Image augmentation pipeline
-- Mask-aware augmentation
-- Augmentation implementation and validation
+### 2. Dataset Analysis
+- Lesion area and size distribution.
+- Pixel-class distribution analysis.
+- Training and validation dataset summaries.
 
-### 3. Dataset Loading
-- Custom dataset implementation
-- Image and mask loading
-- DataLoader preparation
+### 3. Data Augmentation
+- Augmentation configuration.
+- Synchronized image-mask transformations.
+- Visual augmentation validation.
+- Reproducibility and output-integrity audits.
 
-### 4. Verification
-- Image-mask pairing checks
-- Dataset loading validation
-- Preprocessing consistency checks
+### 4. Dataset and DataLoader Implementation
+- `skin_lesion_dataset.py`
+- `skin_lesion_augmentation.py`
+- Dataset loading and validation utilities.
+- Batch-level and tensor-integrity audits.
 
-## Project
-**DERMA-AI: Uncertainty-Aware Skin-Lesion Segmentation Using Deep Learning**
+## Key Artifacts
 
-## Dataset
-**ISIC 2018 Skin Lesion Dataset**
+This directory contains selected Phase 05 research artifacts, including:
 
-## Project Artifacts
-This folder contains the original Phase 05 dataset preparation, augmentation, and data-loading source files and verification records.
+- Dataset audit CSV files.
+- Metadata and partition verification reports.
+- Dataset summary JSON files.
+- Augmentation configuration and validation records.
+- DataLoader audit reports.
+- Selected statistical graphs and visualizations.
+- Python source files for dataset preparation and augmentation.
 
-## Note
-All implementation details and results should be interpreted from the original project files. No unverified results or fabricated metrics have been added.
+## Dataset Availability
+
+Raw skin-lesion images and segmentation masks are not included in this repository. Dataset references and selected audit artifacts are provided for documentation and reproducibility purposes.
+
+## Reproducibility
+
+The audit reports, configuration files, and source code document the data preparation workflow. Reproduction requires access to the corresponding dataset and the appropriate software environment.
+
+## Phase Outcome
+
+Phase 05 establishes the dataset preparation, augmentation, and loading components required for the subsequent model development and training phases.
+
+**Note:** Reported results and audit findings should be interpreted in the context of their corresponding source files and validation procedures.
