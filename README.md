@@ -138,9 +138,7 @@ The reported validation performance does not establish generalisation to indepen
 - Streamlit-based model demonstration
 - Further evaluation on independent datasets
 
-## Author
 
-**Sumaiya Khatun**
 
 **Research Project:** DERMA-AI
 
