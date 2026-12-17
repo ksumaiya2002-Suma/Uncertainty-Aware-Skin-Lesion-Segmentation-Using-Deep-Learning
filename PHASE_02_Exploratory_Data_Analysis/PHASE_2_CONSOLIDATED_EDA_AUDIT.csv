@@ -1,0 +1,4 @@
+Analysis,File_Name,File_Exists,Rows,Columns,Missing_Values,Status
+Image Quality Analysis,PHASE_2_IMAGE_QUALITY_OUTLIER_ANALYSIS.csv,True,2594,6,0,Successfully loaded
+Mask Boundary Analysis,PHASE_2_MASK_BOUNDARY_ANALYSIS.csv,True,2594,14,0,Successfully loaded
+Mask Visual Inspection,PHASE_2_MASK_VISUAL_INSPECTION.csv,True,9,7,0,Successfully loaded

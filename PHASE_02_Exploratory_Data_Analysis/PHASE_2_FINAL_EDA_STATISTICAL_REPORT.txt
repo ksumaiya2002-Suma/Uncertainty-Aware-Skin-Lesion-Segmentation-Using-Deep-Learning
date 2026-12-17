@@ -1,0 +1,42 @@
+PHASE 2 — FINAL EDA STATISTICAL REPORT
+======================================================================
+
+DATASET RECORD COUNTS
+Image Quality Records: 2594
+Mask Boundary Records: 2594
+Visual Inspection Records: 9
+
+IMAGE QUALITY STATISTICS
+             count      mean       std      min       25%       50%       75%        max
+Brightness  2594.0  156.7311   25.2359  33.7042  139.7421  155.6677  172.0949   239.9335
+Contrast    2594.0   26.5384   15.0436   5.9615   14.7238   21.7922   35.3402    95.2437
+Sharpness   2594.0  188.2806  238.1882  11.1575   66.9699  112.4244  210.8063  3404.5323
+
+MASK GEOMETRY STATISTICS
+                          count     mean      std     min     25%      50%      75%      max
+Foreground_Percentage    2594.0  21.4021  20.8366  0.2977  5.1731  13.8084  31.8733   98.665
+Bounding_Box_Percentage  2594.0  29.3730  26.6185  0.3882  7.4176  19.9532  45.1824  100.000
+Border_Contact_Count     2594.0   0.1187   0.4553  0.0000  0.0000   0.0000   0.0000    4.000
+
+VISUAL INSPECTION SUMMARY
+Inspection_Category
+Border Contact       4
+Very Small Lesion    3
+Very Large Lesion    2
+
+DATA INTEGRITY
+
+Image Quality
+Rows: 2594
+Columns: 6
+Missing Values: 0
+
+Mask Boundary
+Rows: 2594
+Columns: 14
+Missing Values: 0
+
+Visual Inspection
+Rows: 9
+Columns: 7
+Missing Values: 0

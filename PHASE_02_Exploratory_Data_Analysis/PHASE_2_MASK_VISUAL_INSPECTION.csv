@@ -1,0 +1,10 @@
+Image_ID,Inspection_Category,Foreground_Percentage,Bounding_Box_Percentage,Border_Contact_Count,Dimensions_Match,Status
+ISIC_0015171,Border Contact,88.407,100.0,4,True,Successfully visualized
+ISIC_0015008,Border Contact,91.508,100.0,4,True,Successfully visualized
+ISIC_0015062,Border Contact,95.816,100.0,4,True,Successfully visualized
+ISIC_0011356,Border Contact,98.665,100.0,4,True,Successfully visualized
+ISIC_0013196,Very Small Lesion,0.298,0.388,0,True,Successfully visualized
+ISIC_0015951,Very Small Lesion,0.32,0.466,0,True,Successfully visualized
+ISIC_0013155,Very Small Lesion,0.421,0.532,0,True,Successfully visualized
+ISIC_0010189,Very Large Lesion,98.192,99.772,2,True,Successfully visualized
+ISIC_0010204,Very Large Lesion,98.125,99.87,3,True,Successfully visualized
