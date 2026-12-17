@@ -1,0 +1,39 @@
+Feature,Data_Source,Inference_Availability,Leakage_Assessment,Recommended_Use,Data_Type,Missing_Values,Unique_Values
+RGB_R_Mean,Original RGB / Grayscale Image,Available from input image,No direct ground-truth dependency,Exploratory image analysis,float64,0,2594
+RGB_G_Mean,Original RGB / Grayscale Image,Available from input image,No direct ground-truth dependency,Exploratory image analysis,float64,0,2594
+RGB_B_Mean,Original RGB / Grayscale Image,Available from input image,No direct ground-truth dependency,Exploratory image analysis,float64,0,2594
+RGB_R_Std,Original RGB / Grayscale Image,Available from input image,No direct ground-truth dependency,Exploratory image analysis,float64,0,2594
+RGB_G_Std,Original RGB / Grayscale Image,Available from input image,No direct ground-truth dependency,Exploratory image analysis,float64,0,2594
+RGB_B_Std,Original RGB / Grayscale Image,Available from input image,No direct ground-truth dependency,Exploratory image analysis,float64,0,2594
+Lesion_R_Mean,Ground Truth Segmentation Mask,Requires ground-truth mask,Not available at inference time,Exploratory analysis only,float64,0,2594
+Lesion_G_Mean,Ground Truth Segmentation Mask,Requires ground-truth mask,Not available at inference time,Exploratory analysis only,float64,0,2594
+Lesion_B_Mean,Ground Truth Segmentation Mask,Requires ground-truth mask,Not available at inference time,Exploratory analysis only,float64,0,2594
+Lesion_R_Std,Ground Truth Segmentation Mask,Requires ground-truth mask,Not available at inference time,Exploratory analysis only,float64,0,2594
+Lesion_G_Std,Ground Truth Segmentation Mask,Requires ground-truth mask,Not available at inference time,Exploratory analysis only,float64,0,2594
+Lesion_B_Std,Ground Truth Segmentation Mask,Requires ground-truth mask,Not available at inference time,Exploratory analysis only,float64,0,2594
+Background_R_Mean,Ground Truth Segmentation Mask,Requires ground-truth mask,Not available at inference time,Exploratory analysis only,float64,0,2594
+Background_G_Mean,Ground Truth Segmentation Mask,Requires ground-truth mask,Not available at inference time,Exploratory analysis only,float64,0,2594
+Background_B_Mean,Ground Truth Segmentation Mask,Requires ground-truth mask,Not available at inference time,Exploratory analysis only,float64,0,2594
+Background_R_Std,Ground Truth Segmentation Mask,Requires ground-truth mask,Not available at inference time,Exploratory analysis only,float64,0,2594
+Background_G_Std,Ground Truth Segmentation Mask,Requires ground-truth mask,Not available at inference time,Exploratory analysis only,float64,0,2594
+Background_B_Std,Ground Truth Segmentation Mask,Requires ground-truth mask,Not available at inference time,Exploratory analysis only,float64,0,2594
+Grayscale_Mean,Original RGB / Grayscale Image,Available from input image,No direct ground-truth dependency,Exploratory image analysis,float64,0,2594
+Grayscale_Std,Original RGB / Grayscale Image,Available from input image,No direct ground-truth dependency,Exploratory image analysis,float64,0,2594
+Lesion_Area_Percentage,Ground Truth Segmentation Mask,Requires ground-truth mask,Not available at inference time,Exploratory analysis only,float64,0,2457
+Bounding_Box_Percentage,Ground Truth Segmentation Mask,Requires ground-truth mask,Not available at inference time,Exploratory analysis only,float64,0,2159
+Contour_Area,Ground Truth Segmentation Mask,Requires ground-truth mask,Not available at inference time,Exploratory analysis only,float64,0,2539
+Perimeter,Ground Truth Segmentation Mask,Requires ground-truth mask,Not available at inference time,Exploratory analysis only,float64,0,2523
+Circularity,Ground Truth Segmentation Mask,Requires ground-truth mask,Not available at inference time,Exploratory analysis only,float64,0,2594
+Solidity,Ground Truth Segmentation Mask,Requires ground-truth mask,Not available at inference time,Exploratory analysis only,float64,0,2594
+R_Absolute_Contrast,Lesion / Background Contrast,Requires ground-truth region separation,Ground-truth-dependent,Exploratory analysis only,float64,0,2594
+G_Absolute_Contrast,Lesion / Background Contrast,Requires ground-truth region separation,Ground-truth-dependent,Exploratory analysis only,float64,0,2594
+B_Absolute_Contrast,Lesion / Background Contrast,Requires ground-truth region separation,Ground-truth-dependent,Exploratory analysis only,float64,0,2594
+R_Normalized_Difference,Lesion / Background Contrast,Requires ground-truth region separation,Ground-truth-dependent,Exploratory analysis only,float64,0,2594
+G_Normalized_Difference,Lesion / Background Contrast,Requires ground-truth region separation,Ground-truth-dependent,Exploratory analysis only,float64,0,2594
+B_Normalized_Difference,Lesion / Background Contrast,Requires ground-truth region separation,Ground-truth-dependent,Exploratory analysis only,float64,0,2594
+R_Relative_Contrast,Lesion / Background Contrast,Requires ground-truth region separation,Ground-truth-dependent,Exploratory analysis only,float64,0,2594
+G_Relative_Contrast,Lesion / Background Contrast,Requires ground-truth region separation,Ground-truth-dependent,Exploratory analysis only,float64,0,2594
+B_Relative_Contrast,Lesion / Background Contrast,Requires ground-truth region separation,Ground-truth-dependent,Exploratory analysis only,float64,0,2594
+RGB_Absolute_Contrast_Magnitude,Lesion / Background Contrast,Requires ground-truth region separation,Ground-truth-dependent,Exploratory analysis only,float64,0,2594
+RGB_Mean_Absolute_Contrast,Lesion / Background Contrast,Requires ground-truth region separation,Ground-truth-dependent,Exploratory analysis only,float64,0,2594
+RGB_Normalized_Contrast_Magnitude,Lesion / Background Contrast,Requires ground-truth region separation,Ground-truth-dependent,Exploratory analysis only,float64,0,2594

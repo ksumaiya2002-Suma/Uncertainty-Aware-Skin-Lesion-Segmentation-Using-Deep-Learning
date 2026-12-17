@@ -1,0 +1,17 @@
+Feature_1,Feature_2,Correlation,Absolute_Correlation,Method,Relationship_Strength
+Lesion_Area_Percentage,Contour_Area,0.999982838504165,0.999982838504165,Spearman,Very Strong
+Lesion_Area_Percentage,Bounding_Box_Percentage,0.9952371176624965,0.9952371176624965,Spearman,Very Strong
+Bounding_Box_Percentage,Contour_Area,0.9949367446755076,0.9949367446755076,Spearman,Very Strong
+RGB_G_Std,Grayscale_Std,0.9823093651210468,0.9823093651210468,Spearman,Very Strong
+RGB_G_Mean,Grayscale_Mean,0.9711924156438276,0.9711924156438276,Spearman,Very Strong
+Bounding_Box_Percentage,Perimeter,0.965094788259897,0.965094788259897,Spearman,Very Strong
+Lesion_Area_Percentage,Perimeter,0.9482246265236218,0.9482246265236218,Spearman,Very Strong
+Contour_Area,Perimeter,0.9470640388352616,0.9470640388352616,Spearman,Very Strong
+Background_G_Mean,Background_B_Mean,0.9401949950037204,0.9401949950037204,Spearman,Very Strong
+Lesion_G_Mean,Lesion_B_Mean,0.9355741481617474,0.9355741481617474,Spearman,Very Strong
+RGB_G_Std,RGB_B_Std,0.9258376154671896,0.9258376154671896,Spearman,Very Strong
+RGB_G_Mean,RGB_B_Mean,0.9215404935258552,0.9215404935258552,Spearman,Very Strong
+RGB_R_Mean,Background_R_Mean,0.9183779494196188,0.9183779494196188,Spearman,Very Strong
+Lesion_G_Std,Lesion_B_Std,0.9113989647377724,0.9113989647377724,Spearman,Very Strong
+RGB_B_Std,Grayscale_Std,0.9108970444984738,0.9108970444984738,Spearman,Very Strong
+Circularity,Solidity,0.9108721955732652,0.9108721955732652,Spearman,Very Strong

@@ -1,0 +1,4 @@
+Inference_Availability,Feature_Count
+Available from input image,8
+Requires ground-truth mask,18
+Requires ground-truth region separation,12
