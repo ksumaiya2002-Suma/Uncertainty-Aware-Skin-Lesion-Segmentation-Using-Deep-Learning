@@ -1,0 +1,47 @@
+{
+    "phase": "6.4.3",
+    "phase_name": "Validation Dataset Foreground and Class-Imbalance Audit",
+    "expected_samples": 100,
+    "audited_samples": 100,
+    "total_pixels": 26214400,
+    "foreground_pixels": 5223860,
+    "background_pixels": 20990540,
+    "global_foreground_percentage": 19.927444458007812,
+    "global_background_percentage": 80.07255554199219,
+    "foreground_background_pixel_ratio": 4.018204928922291,
+    "per_image_foreground_percentage": {
+        "mean": 19.927444458007812,
+        "median": 16.10584259033203,
+        "minimum": 0.991058349609375,
+        "maximum": 63.866424560546875,
+        "q25": 7.187557220458984,
+        "q75": 26.70269012451172
+    },
+    "foreground_distribution_groups": {
+        "below_5_percent": 13,
+        "from_5_to_below_30_percent": 69,
+        "30_percent_or_above": 18
+    },
+    "empty_masks": 0,
+    "full_masks": 0,
+    "invalid_masks": 0,
+    "nonfinite_masks": 0,
+    "validation_checks": {
+        "Validation dataset nonempty": true,
+        "All expected samples retrieved": true,
+        "No nonfinite masks": true,
+        "All masks binary": true,
+        "All sample pixel counts positive": true,
+        "Foreground and background totals consistent": true,
+        "Foreground percentage within valid range": true,
+        "Background percentage within valid range": true,
+        "No empty masks": true,
+        "No full masks": true
+    },
+    "total_checks": 10,
+    "passed": 10,
+    "failed": 0,
+    "model_training_performed": false,
+    "optimizer_updates_performed": false,
+    "overall_status": "PASS"
+}

@@ -1,0 +1,61 @@
+{
+    "phase": "6.4.5",
+    "title": "Complete Training Dataset Mask Prevalence Audit",
+    "timestamp": "2026-11-07T17:23:35.775696",
+    "dataset": {
+        "expected_samples": 2594,
+        "dataframe_samples": 2594,
+        "audited_samples": 2594,
+        "unique_image_ids": 2594,
+        "duplicate_image_ids": 0
+    },
+    "pixel_distribution": {
+        "total_pixels": 680001536,
+        "foreground_pixels": 104099275,
+        "background_pixels": 575902261,
+        "global_foreground_percentage": 15.30868233215285,
+        "global_background_percentage": 84.69131766784716,
+        "background_foreground_ratio": 5.532240844136522
+    },
+    "per_image_foreground_statistics": {
+        "mean_percent": 15.30868233215285,
+        "median_percent": 9.80377197265625,
+        "minimum_percent": 0.19683837890625,
+        "maximum_percent": 74.05548095703125,
+        "q25_percent": 3.489208221435547,
+        "q75_percent": 23.162460327148438
+    },
+    "foreground_distribution_groups": {
+        "below_5_percent": 876,
+        "from_5_to_below_30_percent": 1304,
+        "30_percent_or_above": 414
+    },
+    "mask_integrity": {
+        "empty_masks": 0,
+        "full_masks": 0,
+        "invalid_masks": 0,
+        "nonfinite_masks": 0,
+        "unreadable_masks": 0,
+        "missing_mask_paths_or_files": 0
+    },
+    "validation_checks": {
+        "Training dataset nonempty": true,
+        "Expected sample count matches": true,
+        "All image IDs unique": true,
+        "All expected masks audited": true,
+        "No missing mask paths/files": true,
+        "No unreadable masks": true,
+        "No invalid binary masks": true,
+        "No nonfinite masks": true,
+        "Foreground/background totals consistent": true,
+        "All audited masks have positive pixel counts": true,
+        "Foreground percentages within valid range": true,
+        "Background percentages within valid range": true
+    },
+    "total_checks": 12,
+    "passed_checks": 12,
+    "failed_checks": 0,
+    "augmentation_applied": false,
+    "training_performed": false,
+    "optimizer_updates_performed": false
+}

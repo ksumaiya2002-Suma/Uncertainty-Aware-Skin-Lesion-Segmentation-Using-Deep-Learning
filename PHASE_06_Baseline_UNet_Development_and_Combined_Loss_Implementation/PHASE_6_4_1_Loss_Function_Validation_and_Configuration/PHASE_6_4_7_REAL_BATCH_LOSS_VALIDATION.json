@@ -1,0 +1,86 @@
+{
+    "phase": "6.4.7",
+    "title": "Real Training-Batch Loss Validation",
+    "timestamp": "2026-11-07T17:28:04.827254",
+    "model": {
+        "variable_name": "model",
+        "class": "UNet",
+        "device": "cpu",
+        "original_training_mode": false
+    },
+    "real_sample": {
+        "image_id": "ISIC_0009956",
+        "image_shape": [
+            1,
+            3,
+            512,
+            512
+        ],
+        "mask_shape": [
+            1,
+            1,
+            512,
+            512
+        ]
+    },
+    "numerical_results": [
+        {
+            "configuration": "C1_baseline",
+            "bce_weight": 0.5,
+            "dice_weight": 0.5,
+            "bce_loss": 0.7078999280929565,
+            "dice_loss": 0.7098714113235474,
+            "total_loss": 0.708885669708252,
+            "loss_finite": true,
+            "gradient_finite": true,
+            "gradient_nonzero": true,
+            "gradient_mean_absolute": 1.3533292531064944e-06
+        },
+        {
+            "configuration": "C2_dice_dominant",
+            "bce_weight": 0.25,
+            "dice_weight": 0.75,
+            "bce_loss": 0.7078999280929565,
+            "dice_loss": 0.7098714113235474,
+            "total_loss": 0.7093786001205444,
+            "loss_finite": true,
+            "gradient_finite": true,
+            "gradient_nonzero": true,
+            "gradient_mean_absolute": 1.0625053619151004e-06
+        },
+        {
+            "configuration": "C3_bce_dominant",
+            "bce_weight": 0.75,
+            "dice_weight": 0.25,
+            "bce_loss": 0.7078999280929565,
+            "dice_loss": 0.7098714113235474,
+            "total_loss": 0.7083927392959595,
+            "loss_finite": true,
+            "gradient_finite": true,
+            "gradient_nonzero": true,
+            "gradient_mean_absolute": 1.6441531442978885e-06
+        }
+    ],
+    "validation_checks": {
+        "Image tensor finite": true,
+        "Mask tensor finite": true,
+        "Image has RGB channels": true,
+        "Mask has one channel": true,
+        "Image and mask spatial dimensions match": true,
+        "Mask values binary": true,
+        "Logits shape matches target": true,
+        "Logits finite": true,
+        "All three loss configurations evaluated": true,
+        "All real-batch total losses finite": true,
+        "All real-batch gradients finite": true,
+        "All real-batch gradients nonzero": true,
+        "Model parameter gradients absent": true,
+        "Model mode restored": true
+    },
+    "total_checks": 14,
+    "passed_checks": 14,
+    "failed_checks": 0,
+    "training_performed": false,
+    "optimizer_updates_performed": false,
+    "model_parameters_modified": false
+}

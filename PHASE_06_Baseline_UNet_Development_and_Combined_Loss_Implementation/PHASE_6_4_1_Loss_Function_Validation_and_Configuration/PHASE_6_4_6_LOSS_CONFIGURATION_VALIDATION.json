@@ -1,0 +1,52 @@
+{
+    "phase": "6.4.6",
+    "timestamp": "2026-11-07T17:26:20.014019",
+    "numerical_results": {
+        "C1_baseline": {
+            "total_loss": 0.7985276579856873,
+            "bce_loss": 0.8075222969055176,
+            "dice_loss": 0.7895330190658569,
+            "loss_finite": true,
+            "gradient_finite": true,
+            "gradient_nonzero": true
+        },
+        "C2_dice_dominant": {
+            "total_loss": 0.7940303087234497,
+            "bce_loss": 0.8075222969055176,
+            "dice_loss": 0.7895330190658569,
+            "loss_finite": true,
+            "gradient_finite": true,
+            "gradient_nonzero": true
+        },
+        "C3_bce_dominant": {
+            "total_loss": 0.8030250072479248,
+            "bce_loss": 0.8075222969055176,
+            "dice_loss": 0.7895330190658569,
+            "loss_finite": true,
+            "gradient_finite": true,
+            "gradient_nonzero": true
+        }
+    },
+    "configuration_checks": {
+        "C1_baseline": true,
+        "C2_dice_dominant": true,
+        "C3_bce_dominant": true
+    },
+    "validation_checks": {
+        "Existing loss module imported": true,
+        "Three candidate configurations defined": true,
+        "All configuration weights valid": true,
+        "All configuration weights sum to one": true,
+        "All candidate numerical tests completed": true,
+        "All total losses finite": true,
+        "All gradients finite": true,
+        "All gradients nonzero": true
+    },
+    "total_checks": 8,
+    "passed_checks": 8,
+    "failed_checks": 0,
+    "configuration_file": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_4/PHASE_6_4_6/PHASE_6_4_6_LOSS_CONFIGURATIONS.json",
+    "training_performed": false,
+    "optimizer_updates_performed": false,
+    "model_parameters_modified": false
+}

@@ -1,0 +1,9 @@
+metric,value
+Image_ID,ISIC_0013925
+Foreground_Percentage,39.85748291015625
+BCE_Loss,0.6959664821624756
+Dice_Loss,0.552214503288269
+Combined_Loss,0.6240904927253723
+Combined_BCE_Component,0.6959664821624756
+Combined_Dice_Component,0.552214503288269
+Gradient_Max_Absolute,1.7762254174158443e-06

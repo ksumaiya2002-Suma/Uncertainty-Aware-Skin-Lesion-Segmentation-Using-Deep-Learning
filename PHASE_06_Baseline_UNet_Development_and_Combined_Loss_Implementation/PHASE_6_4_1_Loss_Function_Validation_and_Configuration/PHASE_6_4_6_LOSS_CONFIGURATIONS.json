@@ -1,0 +1,30 @@
+{
+    "phase": "6.4.6",
+    "title": "Loss Configuration Design",
+    "dataset_evidence": {
+        "training_foreground_percentage": 15.30868233215285,
+        "training_background_percentage": 84.69131766784716,
+        "training_background_foreground_ratio": 5.532240844136522,
+        "validation_foreground_percentage": 19.927444,
+        "validation_background_percentage": 80.072556,
+        "validation_background_foreground_ratio": 4.018204928922291
+    },
+    "candidate_configurations": {
+        "C1_baseline": {
+            "bce_weight": 0.5,
+            "dice_weight": 0.5,
+            "purpose": "Equal contribution baseline"
+        },
+        "C2_dice_dominant": {
+            "bce_weight": 0.25,
+            "dice_weight": 0.75,
+            "purpose": "Greater emphasis on region overlap"
+        },
+        "C3_bce_dominant": {
+            "bce_weight": 0.75,
+            "dice_weight": 0.25,
+            "purpose": "Greater emphasis on pixel-wise classification"
+        }
+    },
+    "selection_policy": "No configuration is declared optimal at this stage. Final selection requires controlled training experiments using training data and independent validation evaluation."
+}

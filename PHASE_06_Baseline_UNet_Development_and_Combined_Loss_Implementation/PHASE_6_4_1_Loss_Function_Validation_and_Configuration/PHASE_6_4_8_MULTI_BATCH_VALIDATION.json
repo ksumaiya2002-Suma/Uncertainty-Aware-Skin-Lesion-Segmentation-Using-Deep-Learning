@@ -1,0 +1,51 @@
+{
+    "phase": "6.4.8",
+    "timestamp": "2026-11-07T17:31:11.114927",
+    "batches_evaluated": 5,
+    "loss_evaluations": 15,
+    "configuration_summary": [
+        {
+            "configuration": "C1_baseline",
+            "mean_bce_loss": 0.7093506813049316,
+            "mean_dice_loss": 0.8184003114700318,
+            "mean_total_loss": 0.7638755083084107,
+            "min_total_loss": 0.7337356209754944,
+            "max_total_loss": 0.7871851921081543,
+            "mean_gradient_absolute": 3.0520223504026944e-07
+        },
+        {
+            "configuration": "C2_dice_dominant",
+            "mean_bce_loss": 0.7093506813049316,
+            "mean_dice_loss": 0.8184003114700318,
+            "mean_total_loss": 0.7911378979682923,
+            "min_total_loss": 0.7475622892379761,
+            "max_total_loss": 0.8246790170669556,
+            "mean_gradient_absolute": 2.1557579827913286e-07
+        },
+        {
+            "configuration": "C3_bce_dominant",
+            "mean_bce_loss": 0.7093506813049316,
+            "mean_dice_loss": 0.8184003114700318,
+            "mean_total_loss": 0.7366130828857422,
+            "min_total_loss": 0.7199089527130127,
+            "max_total_loss": 0.749691367149353,
+            "mean_gradient_absolute": 3.948286519062094e-07
+        }
+    ],
+    "validation_checks": {
+        "Five batches evaluated": true,
+        "All batch inputs valid": true,
+        "All expected loss evaluations completed": true,
+        "All total losses finite": true,
+        "All gradients finite": true,
+        "All gradients nonzero": true,
+        "Model parameters unchanged": true,
+        "Original model mode restored": true
+    },
+    "total_checks": 8,
+    "passed_checks": 8,
+    "failed_checks": 0,
+    "training_performed": false,
+    "optimizer_updates_performed": false,
+    "model_parameters_modified": false
+}
