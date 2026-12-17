@@ -1,0 +1,29 @@
+{
+    "phase": "6.2.1",
+    "model_name": "Baseline U-Net",
+    "timestamp": "2026-11-07T16:23:07.195543",
+    "theoretical_trainable_parameters": 7763041,
+    "actual_trainable_parameters": 7763041,
+    "non_trainable_parameters": 0,
+    "parameter_count_matches": true,
+    "conv2d_layers": 19,
+    "convtranspose2d_layers": 4,
+    "batchnorm2d_layers": 18,
+    "maxpool2d_layers": 1,
+    "checks_total": 10,
+    "checks_passed": 10,
+    "checks_failed": 0,
+    "checks": {
+        "Model source file created": true,
+        "Model module imported": true,
+        "Model instantiated successfully": true,
+        "Model placed on CPU": true,
+        "Actual parameter count positive": true,
+        "Actual parameter count matches theoretical": true,
+        "Conv2d layers present": true,
+        "Transposed convolution layers": true,
+        "BatchNorm2d layers": true,
+        "MaxPool2d layers": true
+    },
+    "overall_status": "PASS"
+}

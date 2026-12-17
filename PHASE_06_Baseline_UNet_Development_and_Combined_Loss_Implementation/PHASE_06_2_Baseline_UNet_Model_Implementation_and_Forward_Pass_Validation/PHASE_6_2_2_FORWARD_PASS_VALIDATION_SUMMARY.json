@@ -1,0 +1,49 @@
+{
+    "phase": "6.2.2",
+    "audit": "Baseline U-Net Forward Pass Validation",
+    "timestamp": "2026-11-07T16:24:23.081582",
+    "device": "cpu",
+    "input_shape": [
+        1,
+        3,
+        512,
+        512
+    ],
+    "output_shape": [
+        1,
+        1,
+        512,
+        512
+    ],
+    "execution_time_seconds": 4.632023,
+    "output_logits": {
+        "minimum": 0.0049271597526967525,
+        "maximum": 0.08801206201314926,
+        "mean": 0.0455191433429718,
+        "standard_deviation": 0.008332143537700176
+    },
+    "probability_range": {
+        "minimum": 0.5012317895889282,
+        "maximum": 0.5219888091087341
+    },
+    "trainable_parameters": 7763041,
+    "checks_total": 12,
+    "checks_passed": 12,
+    "checks_failed": 0,
+    "checks": {
+        "Model source available": true,
+        "Configuration available": true,
+        "Input tensor shape valid": true,
+        "Input tensor finite": true,
+        "Forward pass executed": true,
+        "Output shape valid": true,
+        "Output dtype valid": true,
+        "Output finite": true,
+        "Probability range valid": true,
+        "Probability finite": true,
+        "Model evaluation mode": true,
+        "Parameter count valid": true
+    },
+    "overall_status": "PASS",
+    "note": "Single-batch synthetic CPU forward-pass validation. No model training performed."
+}
