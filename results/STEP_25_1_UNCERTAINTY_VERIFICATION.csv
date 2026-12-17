@@ -1,0 +1,4 @@
+model,tta_views,tta_view_count,entropy_shape,variance_shape,status
+Baseline U-Net,"['original', 'horizontal', 'vertical', 'horizontal_vertical']",4,"(100, 1, 512, 512)","(100, 1, 512, 512)",PASS
+Attention U-Net,"['original', 'horizontal', 'vertical', 'horizontal_vertical']",4,"(100, 1, 512, 512)","(100, 1, 512, 512)",PASS
+ResNet34 Attention U-Net V2,"['original', 'horizontal', 'vertical', 'horizontal_vertical']",4,"(100, 1, 512, 512)","(100, 1, 512, 512)",PASS
