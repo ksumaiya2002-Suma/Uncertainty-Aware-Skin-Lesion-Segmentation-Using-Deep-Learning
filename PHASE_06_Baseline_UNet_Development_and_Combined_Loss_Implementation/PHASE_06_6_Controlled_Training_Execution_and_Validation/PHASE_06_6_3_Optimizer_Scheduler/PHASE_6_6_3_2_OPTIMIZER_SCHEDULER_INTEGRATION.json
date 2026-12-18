@@ -1,0 +1,200 @@
+{
+    "phase": "6.6.3.2",
+    "title": "Corrected Optimizer and Scheduler Integration",
+    "device": "cpu",
+    "combination_results": [
+        {
+            "optimizer": "C1_AdamW",
+            "scheduler": "S1_ReduceLROnPlateau",
+            "initial_lr": 0.0001,
+            "updated_lr": 0.0001,
+            "training": {
+                "loss": 0.5937951803207397,
+                "dice_score": 0.5547461368702566,
+                "iou_score": 0.38383992669338873,
+                "samples": 8,
+                "batches": 2,
+                "mean_gradient_norm": 0.06722649931907654
+            },
+            "validation": {
+                "loss": 0.5937457382678986,
+                "dice_score": 0.5557147580783013,
+                "iou_score": 0.3847680097773997,
+                "samples": 8,
+                "batches": 2
+            },
+            "checks": {
+                "Optimizer created": true,
+                "Scheduler created": true,
+                "Optimizer parameters match model": true,
+                "Training processed all 8 samples": true,
+                "Validation processed all 8 samples": true,
+                "All metrics and learning rate finite": true
+            },
+            "status": "PASS"
+        },
+        {
+            "optimizer": "C1_AdamW",
+            "scheduler": "S2_CosineAnnealingLR",
+            "initial_lr": 0.0001,
+            "updated_lr": 9.972636867364526e-05,
+            "training": {
+                "loss": 0.5881055891513824,
+                "dice_score": 0.6453296225461356,
+                "iou_score": 0.4763739085840219,
+                "samples": 8,
+                "batches": 2,
+                "mean_gradient_norm": 0.04496514983475208
+            },
+            "validation": {
+                "loss": 0.588077574968338,
+                "dice_score": 0.6454529647048735,
+                "iou_score": 0.4765083440375288,
+                "samples": 8,
+                "batches": 2
+            },
+            "checks": {
+                "Optimizer created": true,
+                "Scheduler created": true,
+                "Optimizer parameters match model": true,
+                "Training processed all 8 samples": true,
+                "Validation processed all 8 samples": true,
+                "All metrics and learning rate finite": true
+            },
+            "status": "PASS"
+        },
+        {
+            "optimizer": "C2_Adam",
+            "scheduler": "S1_ReduceLROnPlateau",
+            "initial_lr": 0.0001,
+            "updated_lr": 0.0001,
+            "training": {
+                "loss": 0.588492751121521,
+                "dice_score": 0.6316740446324719,
+                "iou_score": 0.46164003698056727,
+                "samples": 8,
+                "batches": 2,
+                "mean_gradient_norm": 0.040162622928619385
+            },
+            "validation": {
+                "loss": 0.588457316160202,
+                "dice_score": 0.6317119393589774,
+                "iou_score": 0.46168051708928004,
+                "samples": 8,
+                "batches": 2
+            },
+            "checks": {
+                "Optimizer created": true,
+                "Scheduler created": true,
+                "Optimizer parameters match model": true,
+                "Training processed all 8 samples": true,
+                "Validation processed all 8 samples": true,
+                "All metrics and learning rate finite": true
+            },
+            "status": "PASS"
+        },
+        {
+            "optimizer": "C2_Adam",
+            "scheduler": "S2_CosineAnnealingLR",
+            "initial_lr": 0.0001,
+            "updated_lr": 9.972636867364526e-05,
+            "training": {
+                "loss": 0.5888378918170929,
+                "dice_score": 0.648328032324866,
+                "iou_score": 0.47964894429560356,
+                "samples": 8,
+                "batches": 2,
+                "mean_gradient_norm": 0.03040547389537096
+            },
+            "validation": {
+                "loss": 0.5888113081455231,
+                "dice_score": 0.6485046407730448,
+                "iou_score": 0.4798422993834434,
+                "samples": 8,
+                "batches": 2
+            },
+            "checks": {
+                "Optimizer created": true,
+                "Scheduler created": true,
+                "Optimizer parameters match model": true,
+                "Training processed all 8 samples": true,
+                "Validation processed all 8 samples": true,
+                "All metrics and learning rate finite": true
+            },
+            "status": "PASS"
+        },
+        {
+            "optimizer": "C3_SGD",
+            "scheduler": "S1_ReduceLROnPlateau",
+            "initial_lr": 0.01,
+            "updated_lr": 0.01,
+            "training": {
+                "loss": 0.5990994572639465,
+                "dice_score": 0.42575227432574175,
+                "iou_score": 0.27044807967157813,
+                "samples": 8,
+                "batches": 2,
+                "mean_gradient_norm": 0.08390460535883904
+            },
+            "validation": {
+                "loss": 0.598846971988678,
+                "dice_score": 0.4299972276208761,
+                "iou_score": 0.27388310084277095,
+                "samples": 8,
+                "batches": 2
+            },
+            "checks": {
+                "Optimizer created": true,
+                "Scheduler created": true,
+                "Optimizer parameters match model": true,
+                "Training processed all 8 samples": true,
+                "Validation processed all 8 samples": true,
+                "All metrics and learning rate finite": true
+            },
+            "status": "PASS"
+        },
+        {
+            "optimizer": "C3_SGD",
+            "scheduler": "S2_CosineAnnealingLR",
+            "initial_lr": 0.01,
+            "updated_lr": 0.009972609750746599,
+            "training": {
+                "loss": 0.599124014377594,
+                "dice_score": 0.4690528492121843,
+                "iou_score": 0.30638082377943315,
+                "samples": 8,
+                "batches": 2,
+                "mean_gradient_norm": 0.07755615934729576
+            },
+            "validation": {
+                "loss": 0.5989077687263489,
+                "dice_score": 0.47173689620411435,
+                "iou_score": 0.3086751849477358,
+                "samples": 8,
+                "batches": 2
+            },
+            "checks": {
+                "Optimizer created": true,
+                "Scheduler created": true,
+                "Optimizer parameters match model": true,
+                "Training processed all 8 samples": true,
+                "Validation processed all 8 samples": true,
+                "All metrics and learning rate finite": true
+            },
+            "status": "PASS"
+        }
+    ],
+    "checks": {
+        "Three optimizer configurations available": true,
+        "Two scheduler configurations available": true,
+        "Six combinations executed": true,
+        "All six combinations passed": true,
+        "All updated learning rates finite": true
+    },
+    "passed": 5,
+    "total": 5,
+    "failed": 0,
+    "overall_status": "PASS",
+    "actual_isic_training": false,
+    "actual_unet_training": false
+}
