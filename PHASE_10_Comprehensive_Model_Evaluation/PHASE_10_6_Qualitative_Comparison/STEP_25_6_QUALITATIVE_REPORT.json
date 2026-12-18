@@ -1,0 +1,127 @@
+{
+    "phase": "PHASE 10",
+    "step": "25.6",
+    "title": "Qualitative Model Comparison",
+    "timestamp": "2026-11-18T13:43:00.451853",
+    "hardware": "CPU",
+    "validation_images": 100,
+    "models_compared": [
+        "Baseline U-Net",
+        "Attention U-Net",
+        "ResNet34 Attention U-Net V2"
+    ],
+    "threshold": 0.5,
+    "representative_selection": "Image closest to the median ground-truth lesion area within each size group",
+    "selected_images": [
+        {
+            "group": "Small",
+            "image_id": "ISIC_0012576",
+            "lesion_area_pixels": 15942,
+            "lesion_area_fraction": 0.0608139038085937
+        },
+        {
+            "group": "Medium",
+            "image_id": "ISIC_0018472",
+            "lesion_area_pixels": 41766,
+            "lesion_area_fraction": 0.1593246459960937
+        },
+        {
+            "group": "Large",
+            "image_id": "ISIC_0017460",
+            "lesion_area_pixels": 81378,
+            "lesion_area_fraction": 0.3104324340820312
+        }
+    ],
+    "error_overlay_legend": {
+        "white": "True Positive",
+        "red": "False Positive",
+        "blue": "False Negative"
+    },
+    "qualitative_metrics": [
+        {
+            "lesion_group": "Small",
+            "image_id": "ISIC_0012576",
+            "model": "Baseline U-Net",
+            "dice": 0.6955016379471063,
+            "TP_pixels": 13057,
+            "FP_pixels": 8548,
+            "FN_pixels": 2885
+        },
+        {
+            "lesion_group": "Small",
+            "image_id": "ISIC_0012576",
+            "model": "Attention U-Net",
+            "dice": 0.7356012125294712,
+            "TP_pixels": 12012,
+            "FP_pixels": 4705,
+            "FN_pixels": 3930
+        },
+        {
+            "lesion_group": "Small",
+            "image_id": "ISIC_0012576",
+            "model": "ResNet34 Attention U-Net V2",
+            "dice": 0.9199052132701422,
+            "TP_pixels": 13587,
+            "FP_pixels": 11,
+            "FN_pixels": 2355
+        },
+        {
+            "lesion_group": "Medium",
+            "image_id": "ISIC_0018472",
+            "model": "Baseline U-Net",
+            "dice": 0.9646041484078294,
+            "TP_pixels": 41273,
+            "FP_pixels": 2536,
+            "FN_pixels": 493
+        },
+        {
+            "lesion_group": "Medium",
+            "image_id": "ISIC_0018472",
+            "model": "Attention U-Net",
+            "dice": 0.972787447903898,
+            "TP_pixels": 41664,
+            "FP_pixels": 2229,
+            "FN_pixels": 102
+        },
+        {
+            "lesion_group": "Medium",
+            "image_id": "ISIC_0018472",
+            "model": "ResNet34 Attention U-Net V2",
+            "dice": 0.963837570032875,
+            "TP_pixels": 41632,
+            "FP_pixels": 2990,
+            "FN_pixels": 134
+        },
+        {
+            "lesion_group": "Large",
+            "image_id": "ISIC_0017460",
+            "model": "Baseline U-Net",
+            "dice": 0.8539821382630747,
+            "TP_pixels": 81326,
+            "FP_pixels": 27759,
+            "FN_pixels": 52
+        },
+        {
+            "lesion_group": "Large",
+            "image_id": "ISIC_0017460",
+            "model": "Attention U-Net",
+            "dice": 0.8195695821940613,
+            "TP_pixels": 81230,
+            "FP_pixels": 35618,
+            "FN_pixels": 148
+        },
+        {
+            "lesion_group": "Large",
+            "image_id": "ISIC_0017460",
+            "model": "ResNet34 Attention U-Net V2",
+            "dice": 0.9709081187493164,
+            "TP_pixels": 79897,
+            "FP_pixels": 3307,
+            "FN_pixels": 1481
+        }
+    ],
+    "figures_created": 3,
+    "training_performed": false,
+    "checkpoints_modified": false,
+    "status": "PASS"
+}
