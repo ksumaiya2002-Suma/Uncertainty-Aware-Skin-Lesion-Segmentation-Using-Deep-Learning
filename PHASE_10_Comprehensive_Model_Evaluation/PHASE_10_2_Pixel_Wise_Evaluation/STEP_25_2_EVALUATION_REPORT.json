@@ -1,0 +1,146 @@
+{
+    "phase": "PHASE 10",
+    "step": "25.2",
+    "title": "Pixel-wise and Confusion-Matrix Evaluation",
+    "timestamp": "2026-11-18T13:32:37.305432",
+    "hardware": "CPU",
+    "validation_images": 100,
+    "models_evaluated": 3,
+    "thresholds": {
+        "Baseline U-Net": 0.5,
+        "Attention U-Net": 0.5,
+        "ResNet34 Attention U-Net V2": 0.5
+    },
+    "global_metrics": [
+        {
+            "model": "Baseline U-Net",
+            "threshold": 0.5,
+            "total_pixels": 26214400,
+            "TP": 4065909,
+            "TN": 20283074,
+            "FP": 707466,
+            "FN": 1157951,
+            "accuracy": 0.928839988708496,
+            "sensitivity": 0.7783342202892114,
+            "specificity": 0.9662959599895953,
+            "precision": 0.8517891429020348,
+            "f1_score": 0.8134067069544729,
+            "balanced_accuracy": 0.8723150901394033,
+            "error_rate": 0.0711600112915039
+        },
+        {
+            "model": "Attention U-Net",
+            "threshold": 0.5,
+            "total_pixels": 26214400,
+            "TP": 4196166,
+            "TN": 20187429,
+            "FP": 803111,
+            "FN": 1027694,
+            "accuracy": 0.9301603317260743,
+            "sensitivity": 0.8032692300329641,
+            "specificity": 0.9617393835508757,
+            "precision": 0.839354570670919,
+            "f1_score": 0.820915536982435,
+            "balanced_accuracy": 0.8825043067919199,
+            "error_rate": 0.06983966827392578
+        },
+        {
+            "model": "ResNet34 Attention U-Net V2",
+            "threshold": 0.5,
+            "total_pixels": 26214400,
+            "TP": 4887045,
+            "TN": 20140683,
+            "FP": 849857,
+            "FN": 336815,
+            "accuracy": 0.9547320556640625,
+            "sensitivity": 0.9355237314935699,
+            "specificity": 0.9595123803389527,
+            "precision": 0.8518613356128447,
+            "f1_score": 0.8917345345150274,
+            "balanced_accuracy": 0.9475180559162613,
+            "error_rate": 0.0452679443359375
+        }
+    ],
+    "confusion_matrices": [
+        {
+            "model": "Baseline U-Net",
+            "TP": 4065909,
+            "FN": 1157951,
+            "FP": 707466,
+            "TN": 20283074
+        },
+        {
+            "model": "Attention U-Net",
+            "TP": 4196166,
+            "FN": 1027694,
+            "FP": 803111,
+            "TN": 20187429
+        },
+        {
+            "model": "ResNet34 Attention U-Net V2",
+            "TP": 4887045,
+            "FN": 336815,
+            "FP": 849857,
+            "TN": 20140683
+        }
+    ],
+    "image_wise_summary": [
+        {
+            "model": "Baseline U-Net",
+            "number_of_images": 100,
+            "accuracy_mean": 0.928839988708496,
+            "accuracy_std": 0.09228324227798207,
+            "sensitivity_mean": 0.8538218697429119,
+            "sensitivity_std": 0.23979234149979242,
+            "specificity_mean": 0.9657249610797058,
+            "specificity_std": 0.03752564985141903,
+            "precision_mean": 0.8211475559501079,
+            "precision_std": 0.19290178101993452,
+            "f1_score_mean": 0.8094718236549093,
+            "f1_score_std": 0.20002087574033234,
+            "balanced_accuracy_mean": 0.9097734154113087,
+            "balanced_accuracy_std": 0.11747121786938883,
+            "error_rate_mean": 0.0711600112915039,
+            "error_rate_std": 0.09228324227798208
+        },
+        {
+            "model": "Attention U-Net",
+            "number_of_images": 100,
+            "accuracy_mean": 0.9301603317260743,
+            "accuracy_std": 0.09420173869731235,
+            "sensitivity_mean": 0.8684857802617565,
+            "sensitivity_std": 0.22573609083051044,
+            "specificity_mean": 0.9599434194941849,
+            "specificity_std": 0.054471020105460025,
+            "precision_mean": 0.833148169469744,
+            "precision_std": 0.19270312781904145,
+            "f1_score_mean": 0.8263054175691109,
+            "f1_score_std": 0.19174089255457605,
+            "balanced_accuracy_mean": 0.9142145998779708,
+            "balanced_accuracy_std": 0.1128778668582632,
+            "error_rate_mean": 0.06983966827392578,
+            "error_rate_std": 0.09420173869731235
+        },
+        {
+            "model": "ResNet34 Attention U-Net V2",
+            "number_of_images": 100,
+            "accuracy_mean": 0.9547320556640625,
+            "accuracy_std": 0.0425176426416942,
+            "sensitivity_mean": 0.9550605559008247,
+            "sensitivity_std": 0.099707127438385,
+            "specificity_mean": 0.955964709351253,
+            "specificity_std": 0.048033402203296084,
+            "precision_mean": 0.8419958609456957,
+            "precision_std": 0.128988939553877,
+            "f1_score_mean": 0.8837497177452783,
+            "f1_score_std": 0.08939228108863945,
+            "balanced_accuracy_mean": 0.9555126326260387,
+            "balanced_accuracy_std": 0.0493949655319772,
+            "error_rate_mean": 0.0452679443359375,
+            "error_rate_std": 0.0425176426416942
+        }
+    ],
+    "training_performed": false,
+    "checkpoints_modified": false,
+    "status": "PASS"
+}
