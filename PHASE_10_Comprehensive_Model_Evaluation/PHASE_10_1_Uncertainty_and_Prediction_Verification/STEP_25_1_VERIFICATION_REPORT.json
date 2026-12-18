@@ -1,0 +1,90 @@
+{
+    "phase": "PHASE 10",
+    "step": "25.1",
+    "title": "Evaluation Environment and Artifact Verification",
+    "timestamp": "2026-11-18T13:28:08.569176",
+    "hardware": "CPU",
+    "gpu_required": false,
+    "validation_images": 100,
+    "models_verified": 3,
+    "ground_truth_shape": [
+        100,
+        1,
+        512,
+        512
+    ],
+    "ground_truth_values": [
+        0,
+        1
+    ],
+    "prediction_results": [
+        {
+            "model": "Baseline U-Net",
+            "shape": "(100, 1, 512, 512)",
+            "dtype": "torch.float16",
+            "minimum": 0.00026345252990722656,
+            "maximum": 1.0,
+            "status": "PASS"
+        },
+        {
+            "model": "Attention U-Net",
+            "shape": "(100, 1, 512, 512)",
+            "dtype": "torch.float16",
+            "minimum": 0.0001817941665649414,
+            "maximum": 1.0,
+            "status": "PASS"
+        },
+        {
+            "model": "ResNet34 Attention U-Net V2",
+            "shape": "(100, 1, 512, 512)",
+            "dtype": "torch.float16",
+            "minimum": 0.0002589225769042969,
+            "maximum": 1.0,
+            "status": "PASS"
+        }
+    ],
+    "uncertainty_results": [
+        {
+            "model": "Baseline U-Net",
+            "tta_views": [
+                "original",
+                "horizontal",
+                "vertical",
+                "horizontal_vertical"
+            ],
+            "tta_view_count": 4,
+            "entropy_shape": "(100, 1, 512, 512)",
+            "variance_shape": "(100, 1, 512, 512)",
+            "status": "PASS"
+        },
+        {
+            "model": "Attention U-Net",
+            "tta_views": [
+                "original",
+                "horizontal",
+                "vertical",
+                "horizontal_vertical"
+            ],
+            "tta_view_count": 4,
+            "entropy_shape": "(100, 1, 512, 512)",
+            "variance_shape": "(100, 1, 512, 512)",
+            "status": "PASS"
+        },
+        {
+            "model": "ResNet34 Attention U-Net V2",
+            "tta_views": [
+                "original",
+                "horizontal",
+                "vertical",
+                "horizontal_vertical"
+            ],
+            "tta_view_count": 4,
+            "entropy_shape": "(100, 1, 512, 512)",
+            "variance_shape": "(100, 1, 512, 512)",
+            "status": "PASS"
+        }
+    ],
+    "training_performed": false,
+    "checkpoints_modified": false,
+    "status": "PASS"
+}
