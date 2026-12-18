@@ -1,4 +1,0 @@
-Model,Parameters,Training status in Phase 8,Best checkpoint epoch
-Baseline U-Net,7763041,Existing baseline checkpoint evaluated,7
-Attention U-Net,7851533,10 epochs trained,7
-ResNet34 Attention U-Net V2,24701389,10 epochs trained,8
