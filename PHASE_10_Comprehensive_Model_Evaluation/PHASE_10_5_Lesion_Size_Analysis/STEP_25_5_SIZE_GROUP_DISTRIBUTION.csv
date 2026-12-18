@@ -1,0 +1,4 @@
+lesion_size_group,image_count,minimum_area_pixels,median_area_pixels,maximum_area_pixels,mean_area_fraction
+Small,33,2598,15942.0,27200,0.057534766919685135
+Medium,33,28244,41766.0,62433,0.162379062536991
+Large,34,62912,80689.0,167422,0.37265553193933826
