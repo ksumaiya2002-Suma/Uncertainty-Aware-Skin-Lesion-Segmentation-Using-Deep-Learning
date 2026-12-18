@@ -1,0 +1,60 @@
+{
+    "phase": "PHASE 10",
+    "step": "25.3",
+    "title": "Boundary Evaluation",
+    "timestamp": "2026-11-18T13:35:35.705521",
+    "hardware": "CPU",
+    "validation_images": 100,
+    "models_evaluated": 3,
+    "threshold": 0.5,
+    "boundary_extraction": "3x3 binary erosion",
+    "HD95_definition": "95th percentile of concatenated symmetric surface distances",
+    "ASSD_definition": "Total bidirectional surface distance divided by total boundary points",
+    "distance_unit": "pixels",
+    "physical_spacing_used": false,
+    "empty_boundary_policy": "Both empty = 0; one empty = NaN and separately flagged",
+    "model_summary": [
+        {
+            "model": "Baseline U-Net",
+            "images_total": 100,
+            "valid_images": 99,
+            "both_empty": 0,
+            "one_empty": 1,
+            "HD95_mean_pixels": 65.8080519937755,
+            "HD95_median_pixels": 48.33218389437829,
+            "HD95_std_pixels": 61.15875659786615,
+            "ASSD_mean_pixels": 21.968413474653328,
+            "ASSD_median_pixels": 12.746679611152192,
+            "ASSD_std_pixels": 22.20699956933166
+        },
+        {
+            "model": "Attention U-Net",
+            "images_total": 100,
+            "valid_images": 99,
+            "both_empty": 0,
+            "one_empty": 1,
+            "HD95_mean_pixels": 61.71323042062423,
+            "HD95_median_pixels": 36.908633371878665,
+            "HD95_std_pixels": 59.48441983692254,
+            "ASSD_mean_pixels": 21.22585599198828,
+            "ASSD_median_pixels": 13.580957223307376,
+            "ASSD_std_pixels": 21.28847844842861
+        },
+        {
+            "model": "ResNet34 Attention U-Net V2",
+            "images_total": 100,
+            "valid_images": 100,
+            "both_empty": 0,
+            "one_empty": 0,
+            "HD95_mean_pixels": 33.30991301115681,
+            "HD95_median_pixels": 20.98445791469046,
+            "HD95_std_pixels": 30.728419128179507,
+            "ASSD_mean_pixels": 12.868612475135585,
+            "ASSD_median_pixels": 9.690709800886793,
+            "ASSD_std_pixels": 10.71467094094887
+        }
+    ],
+    "training_performed": false,
+    "checkpoints_modified": false,
+    "status": "PASS"
+}
