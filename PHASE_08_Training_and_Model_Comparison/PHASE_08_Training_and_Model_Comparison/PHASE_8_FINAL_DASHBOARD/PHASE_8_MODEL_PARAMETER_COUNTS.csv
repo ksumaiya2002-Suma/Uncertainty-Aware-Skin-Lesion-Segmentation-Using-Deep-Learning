@@ -1,0 +1,4 @@
+model,parameters
+Baseline U-Net,7763041
+Attention U-Net,7851533
+ResNet34 Attention U-Net V2,24701389
