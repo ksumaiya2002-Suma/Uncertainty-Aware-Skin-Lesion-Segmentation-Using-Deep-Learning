@@ -1,0 +1,10 @@
+{
+    "step": "24.6.1",
+    "status": "PASS",
+    "hardware": "CPU",
+    "validation_images": 100,
+    "representative_image_id": "ISIC_0021714",
+    "representative_image_index": 58,
+    "graphs_generated": 6,
+    "output_directory": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_9/PHASE_9_6_VISUALISATION"
+}
