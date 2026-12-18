@@ -1,0 +1,47 @@
+{
+    "phase": "6.6.2",
+    "title": "BCE and Dice Loss Integration",
+    "device": "cpu",
+    "training_results": {
+        "loss": 0.5933270156383514,
+        "dice_score": 0.5813449023904416,
+        "iou_score": 0.40978593273030745,
+        "samples": 8,
+        "batches": 2,
+        "mean_gradient_norm": 0.06972064077854156
+    },
+    "validation_results": {
+        "loss": 0.5926809310913086,
+        "dice_score": 0.5883192335175994,
+        "iou_score": 0.4167509025354982,
+        "samples": 8,
+        "batches": 2
+    },
+    "loss_components": {
+        "total_loss": 0.5934847593307495,
+        "bce_loss": 0.6997191905975342,
+        "dice_loss": 0.48725032806396484
+    },
+    "gradient_tracking": [
+        false,
+        false
+    ],
+    "checks": {
+        "Training engine module imported": true,
+        "Loss module imported": true,
+        "Training processed all synthetic samples": true,
+        "Validation processed all synthetic samples": true,
+        "Training loss finite": true,
+        "Validation loss finite": true,
+        "BCE, Dice and total losses finite": true,
+        "Combined loss formula consistent": true,
+        "Validation gradient tracking disabled": true,
+        "Training and validation metrics finite": true
+    },
+    "passed": 10,
+    "total": 10,
+    "failed": 0,
+    "overall_status": "PASS",
+    "actual_isic_training": false,
+    "actual_unet_training": false
+}
