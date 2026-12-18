@@ -1,0 +1,145 @@
+{
+    "phase": "PHASE 7",
+    "project": "Uncertainty-Aware Skin-Lesion Segmentation Using Deep Learning",
+    "dataset": "ISIC 2018 Task 1",
+    "timestamp": "2026-11-12T05:40:47.907756",
+    "model_parameters": {
+        "Baseline U-Net": 7763041,
+        "Attention U-Net": 7851533,
+        "ResNet34 Attention U-Net V2": 24701389
+    },
+    "attention_unet_additional_parameters": 88492,
+    "attention_unet_relative_increase_percent": 1.1399141135542115,
+    "resnet34_v2_additional_parameters": 16938348,
+    "pretrained_encoder_tensors_verified": 180,
+    "forward_input_shape": [
+        1,
+        3,
+        512,
+        512
+    ],
+    "forward_output_shape": [
+        1,
+        1,
+        512,
+        512
+    ],
+    "forward_time_seconds": 4.646326047000002,
+    "attention_map_results": {
+        "AG4": {
+            "shape": [
+                1,
+                1,
+                32,
+                32
+            ],
+            "expected_shape": [
+                1,
+                1,
+                32,
+                32
+            ],
+            "shape_pass": true,
+            "finite": true,
+            "minimum": 0.5019420981407166,
+            "maximum": 0.5931107997894287,
+            "range_0_to_1_pass": true
+        },
+        "AG3": {
+            "shape": [
+                1,
+                1,
+                64,
+                64
+            ],
+            "expected_shape": [
+                1,
+                1,
+                64,
+                64
+            ],
+            "shape_pass": true,
+            "finite": true,
+            "minimum": 0.4193990230560303,
+            "maximum": 0.5280131101608276,
+            "range_0_to_1_pass": true
+        },
+        "AG2": {
+            "shape": [
+                1,
+                1,
+                128,
+                128
+            ],
+            "expected_shape": [
+                1,
+                1,
+                128,
+                128
+            ],
+            "shape_pass": true,
+            "finite": true,
+            "minimum": 0.44569578766822815,
+            "maximum": 0.6328750848770142,
+            "range_0_to_1_pass": true
+        },
+        "AG1": {
+            "shape": [
+                1,
+                1,
+                256,
+                256
+            ],
+            "expected_shape": [
+                1,
+                1,
+                256,
+                256
+            ],
+            "shape_pass": true,
+            "finite": true,
+            "minimum": 0.41441580653190613,
+            "maximum": 0.5580384731292725,
+            "range_0_to_1_pass": true
+        }
+    },
+    "technical_verification": {
+        "Official ResNet34 weights verified": true,
+        "Pretrained encoder loaded": true,
+        "180 encoder tensors verified": true,
+        "Full-resolution output verified": true,
+        "Output finite": true,
+        "CPU-only forward verification": true,
+        "No training": true
+    },
+    "source_integrity": {
+        "baseline_unet.py": {
+            "exists": true,
+            "hash_match": true,
+            "sha256": "1a38566df0d2e13cbb0efa0a4afb87d6c1366285c58823f3b55e5888ff81a27b"
+        },
+        "attention_unet.py": {
+            "exists": true,
+            "hash_match": true,
+            "sha256": "c3db923043764c40dc1b9b24955473d924c092a0d97f163a4c65d824c4fea3ee"
+        },
+        "attention_gate.py": {
+            "exists": true,
+            "hash_match": true,
+            "sha256": "0eb87ecf0c5cc2dc11d46401215ddd79ad07352d3dcd8948550b550a69c37d7e"
+        },
+        "resnet34_attention_unet_v2.py": {
+            "exists": true,
+            "hash_match": true,
+            "sha256": "aa126798fc05b310446814287763924104d0a9807d4c274e9e4238a822c54b51"
+        }
+    },
+    "graphs": [
+        "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_7/PHASE_7_FINAL_ANALYSIS/GRAPHS/GRAPH_1_MODEL_PARAMETERS.png",
+        "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_7/PHASE_7_FINAL_ANALYSIS/GRAPHS/GRAPH_2_ATTENTION_GATE_RANGES.png",
+        "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_7/PHASE_7_FINAL_ANALYSIS/GRAPHS/GRAPH_3_ARCHITECTURE_OVERVIEW.png"
+    ],
+    "training_performed": false,
+    "phase8_started": false,
+    "performance_superiority_claimed": false
+}
