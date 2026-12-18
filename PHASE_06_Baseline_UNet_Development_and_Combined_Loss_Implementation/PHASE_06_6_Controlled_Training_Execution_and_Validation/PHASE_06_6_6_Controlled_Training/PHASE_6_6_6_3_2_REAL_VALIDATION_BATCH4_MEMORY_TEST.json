@@ -1,0 +1,62 @@
+{
+    "phase": "6.6.6.3.2",
+    "test": "Real ISIC Batch-4 Validation GPU Memory Test",
+    "gpu": "Tesla T4",
+    "parameter_count": 7763041,
+    "validation_result": {
+        "real_validation_batch": true,
+        "batch_size": 4,
+        "image_shape": [
+            4,
+            3,
+            512,
+            512
+        ],
+        "mask_shape": [
+            4,
+            1,
+            512,
+            512
+        ],
+        "logits_shape": [
+            4,
+            1,
+            512,
+            512
+        ],
+        "probability_shape": [
+            4,
+            1,
+            512,
+            512
+        ],
+        "forward_pass_only": true,
+        "gradients_enabled": false,
+        "duration_seconds": 0.1385,
+        "peak_allocated_gpu_gb": 1.0665,
+        "peak_reserved_gpu_gb": 1.2017,
+        "probability_min": 0.5069565773010254,
+        "probability_max": 0.516714870929718
+    },
+    "error": null,
+    "free_gpu_memory_before_gb": 15.3426,
+    "free_gpu_memory_after_gb": 15.3426,
+    "original_model_state_unchanged": true,
+    "optimizer_step_performed": false,
+    "training_performed": false,
+    "checks": {
+        "CUDA available": true,
+        "GPU is Tesla T4": true,
+        "Real validation batch contains four images": true,
+        "Validation image shape correct": true,
+        "Validation mask shape correct": true,
+        "Forward pass completed": true,
+        "Output shape matches mask": true,
+        "Probability values are finite and valid": true,
+        "Gradients disabled during validation": true,
+        "Original model state unchanged": true
+    },
+    "passed": 10,
+    "failed": 0,
+    "overall_status": "PASS"
+}

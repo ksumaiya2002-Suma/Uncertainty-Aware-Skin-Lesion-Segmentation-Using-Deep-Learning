@@ -1,0 +1,49 @@
+{
+    "phase": "6.6.6.3.3",
+    "title": "Consolidated Training and Validation GPU Memory Feasibility Audit",
+    "timestamp_utc": "2026-11-07T18:41:20.576298",
+    "training_report": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_6/PHASE_6_6_6/PHASE_6_6_6_3_1_CORRECTED_BATCH4_MEMORY_TEST.json",
+    "validation_report": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_6/PHASE_6_6_6/PHASE_6_6_6_3_2_REAL_VALIDATION_BATCH4_MEMORY_TEST.json",
+    "memory_comparison": {
+        "gpu": "Tesla T4",
+        "batch_size": 4,
+        "image_resolution": "512x512",
+        "training": {
+            "peak_allocated_gb": 3.6368,
+            "peak_reserved_gb": 4.3621,
+            "duration_seconds": 0.4173
+        },
+        "validation": {
+            "peak_allocated_gb": 1.0665,
+            "peak_reserved_gb": 1.2017,
+            "duration_seconds": 0.1385
+        },
+        "allocated_memory_difference_gb": 2.5703,
+        "reserved_memory_difference_gb": 3.1604
+    },
+    "checks": {
+        "Training report exists": true,
+        "Validation report exists": true,
+        "Training report status PASS": true,
+        "Validation report status PASS": true,
+        "Both tests used Tesla T4": true,
+        "Both tests used batch size 4": true,
+        "Both tests used 512x512 images": true,
+        "Training completed exactly one optimizer step": true,
+        "Validation performed forward pass only": true,
+        "Training loss is finite": true,
+        "Training gradient norm is finite": true,
+        "Training model weights restored": true,
+        "Validation model state unchanged": true,
+        "Training peak memory is positive": true,
+        "Validation peak memory is positive": true,
+        "Training and validation durations are positive": true,
+        "No full training was performed in either test": true
+    },
+    "passed": 17,
+    "failed": 0,
+    "total_checks": 17,
+    "full_training_performed": false,
+    "batch4_feasibility": "SUPPORTED_BY_CONTROLLED_TESTS",
+    "overall_status": "PASS"
+}

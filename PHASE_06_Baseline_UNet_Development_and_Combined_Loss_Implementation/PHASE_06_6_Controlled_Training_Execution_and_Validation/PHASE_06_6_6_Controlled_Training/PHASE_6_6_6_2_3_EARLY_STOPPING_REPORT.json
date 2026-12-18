@@ -1,0 +1,61 @@
+{
+    "phase": "6.6.6.2.3",
+    "title": "Early Stopping and Best Checkpoint Validation",
+    "device": "cuda",
+    "dataset": "Synthetic",
+    "model": "Temporary CNN",
+    "result": {
+        "status": "completed",
+        "start_epoch": 1,
+        "last_epoch": 2,
+        "epochs_run": 2,
+        "best_validation_loss": 0.6121612787246704,
+        "history": [
+            {
+                "epoch": 1,
+                "train_loss": 0.6143652200698853,
+                "validation_loss": 0.6121612787246704,
+                "dice_score": 0.0004882812744021415,
+                "iou_score": 0.00024420026861430525,
+                "learning_rate": 0.001,
+                "epoch_duration_seconds": 0.01877450942993164
+            },
+            {
+                "epoch": 2,
+                "train_loss": 0.6109655350446701,
+                "validation_loss": 0.6088488399982452,
+                "dice_score": 0.00678952475735234,
+                "iou_score": 0.0034063260583112815,
+                "learning_rate": 0.001,
+                "epoch_duration_seconds": 0.017527103424072266
+            }
+        ],
+        "latest_checkpoint": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_6/PHASE_6_6_6/TEST_6_6_6_2_3/CHECKPOINTS/latest_checkpoint.pth",
+        "best_checkpoint": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_6/PHASE_6_6_6/TEST_6_6_6_2_3/CHECKPOINTS/best_checkpoint.pth",
+        "csv_log": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_6/PHASE_6_6_6/TEST_6_6_6_2_3/LOGS/training_history.csv",
+        "json_log": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_6/PHASE_6_6_6/TEST_6_6_6_2_3/LOGS/training_history.json"
+    },
+    "latest_checkpoint_epoch": 2,
+    "best_checkpoint_epoch": 1,
+    "logged_records": 2,
+    "checks": {
+        "Training runner completed": true,
+        "Early stopping activated before epoch five": true,
+        "Early stopping stopped at epoch two": true,
+        "Exactly two epochs executed": true,
+        "Latest checkpoint exists": true,
+        "Best checkpoint exists": true,
+        "Latest checkpoint stores final epoch": true,
+        "Best checkpoint stores epoch one": true,
+        "CSV contains two records": true,
+        "JSON contains two records": true,
+        "Best validation loss matches epoch one": true,
+        "Latest checkpoint records one stale epoch": true,
+        "All logged metrics finite": true
+    },
+    "passed": 13,
+    "failed": 0,
+    "isic_training_performed": false,
+    "unet_training_performed": false,
+    "status": "PASS"
+}

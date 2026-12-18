@@ -1,0 +1,69 @@
+{
+    "phase": "6.6.6.2.4",
+    "title": "Consolidated Resumable Training Pipeline Audit",
+    "subphase_reports": {
+        "6.6.6.2.1": {
+            "path": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_6/PHASE_6_6_6/PHASE_6_6_6_2_1_RUNNER_DEVELOPMENT_REPORT.json",
+            "readable": true,
+            "status": "PASS",
+            "passed": 22,
+            "failed": 0
+        },
+        "6.6.6.2.2": {
+            "path": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_6/PHASE_6_6_6/PHASE_6_6_6_2_2_CORRECTED_RESUME_TEST.json",
+            "readable": true,
+            "status": "PASS",
+            "passed": 18,
+            "failed": 0
+        },
+        "6.6.6.2.3": {
+            "path": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_6/PHASE_6_6_6/PHASE_6_6_6_2_3_EARLY_STOPPING_REPORT.json",
+            "readable": true,
+            "status": "PASS",
+            "passed": 13,
+            "failed": 0
+        }
+    },
+    "runner_module": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_6/PHASE_6_6_6/resumable_training_runner.py",
+    "synthetic_resume_artifacts": {
+        "latest_checkpoint": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_6/PHASE_6_6_6/TEST_6_6_6_2_2/CHECKPOINTS/latest_checkpoint.pth",
+        "best_checkpoint": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_6/PHASE_6_6_6/TEST_6_6_6_2_2/CHECKPOINTS/best_checkpoint.pth",
+        "csv_log": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_6/PHASE_6_6_6/TEST_6_6_6_2_2/LOGS/training_history.csv",
+        "json_log": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_6/PHASE_6_6_6/TEST_6_6_6_2_2/LOGS/training_history.json"
+    },
+    "early_stopping_artifacts": {
+        "latest_checkpoint": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_6/PHASE_6_6_6/TEST_6_6_6_2_3/CHECKPOINTS/latest_checkpoint.pth",
+        "best_checkpoint": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_6/PHASE_6_6_6/TEST_6_6_6_2_3/CHECKPOINTS/best_checkpoint.pth"
+    },
+    "checks": {
+        "6.6.6.2.1 report exists and readable": true,
+        "6.6.6.2.1 report passed": true,
+        "6.6.6.2.2 report exists and readable": true,
+        "6.6.6.2.2 report passed": true,
+        "6.6.6.2.3 report exists and readable": true,
+        "6.6.6.2.3 report passed": true,
+        "Resumable runner file exists": true,
+        "Runner syntax valid": true,
+        "Runner supports train_one_epoch": true,
+        "Runner supports validate_one_epoch": true,
+        "Runner supports save_checkpoint": true,
+        "Runner supports load_checkpoint": true,
+        "Runner supports append_epoch_log": true,
+        "Runner supports latest_checkpoint.pth": true,
+        "Runner supports best_checkpoint.pth": true,
+        "Runner supports ReduceLROnPlateau": true,
+        "Runner supports epochs_without_improvement": true,
+        "Runner supports early_stopping_patience": true,
+        "Synthetic latest checkpoint exists": true,
+        "Synthetic best checkpoint exists": true,
+        "Synthetic CSV log exists": true,
+        "Synthetic JSON log exists": true,
+        "Early stopping latest checkpoint exists": true,
+        "Early stopping best checkpoint exists": true
+    },
+    "passed": 24,
+    "failed": 0,
+    "full_isic_training_performed": false,
+    "full_unet_training_performed": false,
+    "status": "PASS"
+}
