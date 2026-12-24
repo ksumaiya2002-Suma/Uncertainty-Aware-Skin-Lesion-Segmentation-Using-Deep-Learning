@@ -1,81 +1,56 @@
+# PHASE 11 — Statistical Analysis and Explainability
 
+## DERMA-AI: Uncertainty-Aware Skin-Lesion Segmentation Using Deep Learning
 
-# PHASE 11 — Statistical Analysis & Explainability Dashboard
+### Overview
+Phase 11 focuses on the statistical evaluation, prediction behaviour, error analysis, explainability, and final verification of the DERMA-AI skin-lesion segmentation research project.
 
-### DERMA-AI | Uncertainty-Aware Skin-Lesion Segmentation Using Deep Learning
+This phase organizes research evidence and visual outputs to support a structured understanding of model performance, reliability, prediction characteristics, and explainability.
 
-An interactive research dashboard presenting statistical evaluation, model comparison, prediction analysis, uncertainty assessment, and explainability insights for deep learning-based skin-lesion segmentation.
+### Research Objectives
+- Perform statistical analysis of segmentation model performance.
+- Examine prediction behaviour and model reliability.
+- Investigate pixel-level and image-level error patterns.
+- Analyze explainability through Grad-CAM and attention visualizations.
+- Maintain structured verification records for research artifacts.
+- Present findings through an interactive research dashboard.
 
----
+### Phase Structure
 
-## Overview
-
-This dashboard is a key research deliverable of Phase 11 of the DERMA-AI project. It brings together statistical findings, model evaluation results, visual evidence, and explainability analysis in a single interactive interface.
-
-The dashboard is designed to support a deeper understanding of segmentation performance, model reliability, prediction behaviour, and the interpretation of model outputs.
-
-## Research Highlights
-
-- Comparative analysis of three segmentation architectures.
-- Paired statistical comparisons using Wilcoxon signed-rank tests with Holm correction.
-- Bootstrap confidence interval analysis.
-- Boundary-based performance evaluation.
-- Threshold sensitivity analysis.
-- Prediction error analysis.
-- Confidence and calibration assessment.
-- Explainability visualizations, including Grad-CAM and attention maps.
-
-## Model Architectures
-
-| Model | Description |
+| Section | Description |
 |---|---|
-| Baseline U-Net | Baseline segmentation architecture |
-| Attention U-Net | Attention-guided segmentation architecture |
-| ResNet34 Attention U-Net V2 | ResNet34-based attention segmentation architecture |
+| `Statistical_Analysis/` | Statistical evaluation, model metrics, and confidence intervals |
+| `Prediction_Behaviour/` | Analysis of model prediction behaviour |
+| `Error_Analysis/` | Pixel-level errors, failure patterns, and difficult-image investigation |
+| `Explainability/` | Architecture inspection, Grad-CAM, and attention-based evidence |
+| `Final_Verification/` | Final artifact inventory and validation records |
+| `dashboard/` | Interactive Phase 11 research dashboard |
 
-## Dashboard Contents
+### Model Architectures
+- Baseline U-Net
+- Attention U-Net
+- ResNet34 Attention U-Net V2
 
-| Section | Research Focus |
-|---|---|
-| Research Overview | Summary of the research evaluation |
-| Model Performance | Comparative model performance |
-| Statistical Comparisons | Paired statistical testing |
-| Confidence Intervals | Bootstrap-based uncertainty estimation |
-| Boundary Metrics | Boundary-level segmentation evaluation |
-| Threshold Sensitivity | Performance across prediction thresholds |
-| Error Analysis | Analysis of prediction errors |
-| Confidence & Calibration | Prediction confidence assessment |
-| Explainability | Grad-CAM and attention-map visual evidence |
-
-## Technology Stack
-
+### Research Technologies
 - Python
 - PyTorch
-- HTML5
-- CSS3
-- JavaScript
+- Deep Learning
+- Computer Vision
 - Statistical Analysis
 - Explainable AI
+- HTML, CSS, and JavaScript
+- CSV and JSON-based research documentation
 
-## Dashboard File
+### Dashboard
+The interactive dashboard presents statistical evaluation, model comparison, prediction analysis, uncertainty assessment, and explainability insights.
 
-**`PHASE_11_FINAL_DASHBOARD.html`**
-
-The self-contained HTML dashboard includes interactive research visualizations and embedded visual evidence.
-
-## How to View
-
-1. Open `PHASE_11_FINAL_DASHBOARD.html` in a web browser.
-2. Explore the available research sections.
-3. Review model comparisons, statistical findings, and explainability visualizations.
-
-## Research Objective
-
-The objective of this phase is to strengthen the evaluation and interpretation of skin-lesion segmentation models through statistical analysis, prediction behaviour assessment, and explainability techniques.
+### Research Scope
+This project is an academic deep-learning research project and is not intended for clinical diagnosis or medical decision-making.
 
 ---
 
 **Project:** DERMA-AI  
-**Research Area:** Deep Learning | Medical Image Segmentation | Uncertainty Quantification | Explainable AI
+**Phase:** 11  
+**Focus:** Statistical Analysis and Explainability
 
 
