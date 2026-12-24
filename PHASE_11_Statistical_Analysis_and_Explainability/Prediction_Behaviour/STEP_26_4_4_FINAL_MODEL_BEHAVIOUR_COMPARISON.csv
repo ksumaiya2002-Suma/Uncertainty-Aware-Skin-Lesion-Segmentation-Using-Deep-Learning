@@ -1,0 +1,4 @@
+model,mean_fp_confidence,mean_fn_confidence,high_confidence_fp_fraction,high_confidence_fn_fraction,brier_score,binary_nll,ece,mean_image_ece
+Baseline U-Net,0.808813,0.892336,0.343479,0.652439,0.057791,0.218507,0.040962,0.06337
+Attention U-Net,0.801289,0.888197,0.327462,0.639376,0.056174,0.215546,0.038031,0.062091
+ResNet34 Attention U-Net V2,0.814134,0.816111,0.37796,0.329029,0.034355,0.122436,0.024088,0.044053

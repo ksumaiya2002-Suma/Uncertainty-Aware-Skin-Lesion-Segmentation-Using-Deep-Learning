@@ -1,0 +1,169 @@
+{
+    "step": "26.4.4",
+    "title": "Final Prediction Behaviour Analysis",
+    "status": "PASS",
+    "generated_at": "2026-11-18T14:33:32.127662",
+    "models_evaluated": [
+        "Baseline U-Net",
+        "Attention U-Net",
+        "ResNet34 Attention U-Net V2"
+    ],
+    "source_reports_verified": 3,
+    "source_report_paths": {
+        "confidence_analysis": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_4_PREDICTION_BEHAVIOUR/STEP_26_4_1_CONFIDENCE_ANALYSIS/STEP_26_4_1_CONFIDENCE_ANALYSIS_REPORT.json",
+        "calibration_analysis": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_4_PREDICTION_BEHAVIOUR/STEP_26_4_2_CALIBRATION_ANALYSIS/STEP_26_4_2_CALIBRATION_ANALYSIS_REPORT.json",
+        "integrated_behaviour": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_4_PREDICTION_BEHAVIOUR/STEP_26_4_3_INTEGRATED_BEHAVIOUR_ANALYSIS/STEP_26_4_3_INTEGRATED_BEHAVIOUR_REPORT.json"
+    },
+    "model_comparison": [
+        {
+            "model": "Baseline U-Net",
+            "mean_fp_confidence": 0.808813,
+            "mean_fn_confidence": 0.892336,
+            "high_confidence_fp_fraction": 0.343479,
+            "high_confidence_fn_fraction": 0.652439,
+            "brier_score": 0.057791,
+            "binary_nll": 0.218507,
+            "ece": 0.040962,
+            "mean_image_ece": 0.06337
+        },
+        {
+            "model": "Attention U-Net",
+            "mean_fp_confidence": 0.801289,
+            "mean_fn_confidence": 0.888197,
+            "high_confidence_fp_fraction": 0.327462,
+            "high_confidence_fn_fraction": 0.639376,
+            "brier_score": 0.056174,
+            "binary_nll": 0.215546,
+            "ece": 0.038031,
+            "mean_image_ece": 0.062091
+        },
+        {
+            "model": "ResNet34 Attention U-Net V2",
+            "mean_fp_confidence": 0.814134,
+            "mean_fn_confidence": 0.816111,
+            "high_confidence_fp_fraction": 0.37796,
+            "high_confidence_fn_fraction": 0.329029,
+            "brier_score": 0.034355,
+            "binary_nll": 0.122436,
+            "ece": 0.024088,
+            "mean_image_ece": 0.044053
+        }
+    ],
+    "scientific_findings": {
+        "confidence_analysis": [
+            "Baseline U-Net and Attention U-Net have higher mean confidence on false negatives than false positives.",
+            "ResNet34 Attention U-Net V2 has lower mean false-negative confidence than the other two models.",
+            "ResNet34 Attention U-Net V2 has the highest high-confidence false-positive fraction."
+        ],
+        "calibration_analysis": [
+            "ResNet34 Attention U-Net V2 has the lowest Brier Score.",
+            "ResNet34 Attention U-Net V2 has the lowest Binary Negative Log-Likelihood.",
+            "ResNet34 Attention U-Net V2 has the lowest pooled pixel-level Expected Calibration Error.",
+            "Attention U-Net has slightly lower calibration errors than Baseline U-Net."
+        ],
+        "overall_interpretation": [
+            "ResNet34 Attention U-Net V2 demonstrates the strongest calibration results among the three evaluated models on this validation dataset.",
+            "Lower calibration metrics do not imply that every individual prediction is correct.",
+            "High-confidence false positives remain an important error pattern for ResNet34 Attention U-Net V2."
+        ],
+        "limitations": [
+            "Confidence is defined using the predicted-class probability.",
+            "ECE depends on the selected number and boundaries of bins.",
+            "Pixel-level observations are spatially correlated.",
+            "Validation-set calibration does not establish external or clinical calibration.",
+            "The analysis does not establish causal explanations for model errors."
+        ]
+    },
+    "source_report_contents": {
+        "confidence_analysis": {
+            "step": "26.4.1",
+            "status": "PASS",
+            "models": 3,
+            "validation_images_per_model": 100,
+            "pixel_categories": [
+                "TP",
+                "FP",
+                "TN",
+                "FN"
+            ],
+            "threshold": 0.5,
+            "high_confidence_threshold": 0.9,
+            "confidence_definition": "Probability of the predicted class: p for positive predictions and 1-p for negative predictions.",
+            "training_performed": false,
+            "checkpoints_modified": false,
+            "confidence_metrics_csv": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_4_PREDICTION_BEHAVIOUR/STEP_26_4_1_CONFIDENCE_ANALYSIS/STEP_26_4_1_PIXEL_CONFIDENCE_METRICS.csv",
+            "histogram_data_csv": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_4_PREDICTION_BEHAVIOUR/STEP_26_4_1_CONFIDENCE_ANALYSIS/STEP_26_4_1_CONFIDENCE_HISTOGRAM_DATA.csv",
+            "model_summary_csv": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_4_PREDICTION_BEHAVIOUR/STEP_26_4_1_CONFIDENCE_ANALYSIS/STEP_26_4_1_MODEL_ERROR_CONFIDENCE_SUMMARY.csv",
+            "visualization_directory": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_4_PREDICTION_BEHAVIOUR/STEP_26_4_1_CONFIDENCE_ANALYSIS/VISUALIZATIONS",
+            "generated_at": "2026-11-18T14:23:48.152621"
+        },
+        "calibration_analysis": {
+            "step": "26.4.2",
+            "status": "PASS",
+            "models": 3,
+            "validation_images_per_model": 100,
+            "calibration_bins": 15,
+            "pooled_pixel_count_per_model": 26214400,
+            "metrics": [
+                "Brier Score",
+                "Binary Negative Log-Likelihood",
+                "Expected Calibration Error"
+            ],
+            "calibration_method": "Equal-width probability bins; pooled pixel-level reliability analysis.",
+            "training_performed": false,
+            "checkpoints_modified": false,
+            "summary_csv": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_4_PREDICTION_BEHAVIOUR/STEP_26_4_2_CALIBRATION_ANALYSIS/STEP_26_4_2_CALIBRATION_METRICS.csv",
+            "reliability_csv": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_4_PREDICTION_BEHAVIOUR/STEP_26_4_2_CALIBRATION_ANALYSIS/STEP_26_4_2_RELIABILITY_BIN_DATA.csv",
+            "visualization_directory": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_4_PREDICTION_BEHAVIOUR/STEP_26_4_2_CALIBRATION_ANALYSIS/VISUALIZATIONS",
+            "generated_at": "2026-11-18T14:25:26.074944"
+        },
+        "integrated_behaviour": {
+            "step": "26.4.3",
+            "title": "Integrated Prediction Behaviour Analysis",
+            "status": "PASS",
+            "timestamp": "2026-11-18T14:30:40.978673",
+            "models": [
+                "Baseline U-Net",
+                "Attention U-Net",
+                "ResNet34 Attention U-Net V2"
+            ],
+            "source_reports_verified": 2,
+            "numeric_evidence_records": 8,
+            "source_csv_files_found": 5,
+            "comparison_rows": 3,
+            "training_performed": false,
+            "checkpoints_modified": false,
+            "gpu_required": false,
+            "output_files": [
+                "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_4_PREDICTION_BEHAVIOUR/STEP_26_4_3_INTEGRATED_BEHAVIOUR_ANALYSIS/STEP_26_4_3_INTEGRATED_NUMERIC_EVIDENCE.csv",
+                "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_4_PREDICTION_BEHAVIOUR/STEP_26_4_3_INTEGRATED_BEHAVIOUR_ANALYSIS/STEP_26_4_3_SOURCE_CSV_INVENTORY.csv",
+                "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_4_PREDICTION_BEHAVIOUR/STEP_26_4_3_INTEGRATED_BEHAVIOUR_ANALYSIS/STEP_26_4_3_INTEGRATED_MODEL_COMPARISON.csv",
+                "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_4_PREDICTION_BEHAVIOUR/STEP_26_4_3_INTEGRATED_BEHAVIOUR_ANALYSIS/STEP_26_4_3_INTERPRETATION.json"
+            ],
+            "interpretation": {
+                "confidence_observations": [
+                    "Baseline U-Net and Attention U-Net show higher mean confidence on false negatives than false positives.",
+                    "ResNet34 Attention U-Net V2 has lower mean false-negative confidence than the other two models.",
+                    "ResNet34 Attention U-Net V2 has the highest high-confidence false-positive fraction among the three models."
+                ],
+                "calibration_observations": [
+                    "ResNet34 Attention U-Net V2 has the lowest Brier Score.",
+                    "ResNet34 Attention U-Net V2 has the lowest Binary NLL.",
+                    "ResNet34 Attention U-Net V2 has the lowest pooled pixel-level ECE.",
+                    "Attention U-Net is slightly better than Baseline U-Net on all three pooled calibration metrics."
+                ],
+                "limitations": [
+                    "Predicted-class confidence is not equivalent to calibrated probability.",
+                    "ECE depends on the chosen binning strategy.",
+                    "Pixel observations are spatially correlated.",
+                    "Validation-set calibration does not establish external or clinical calibration.",
+                    "These results do not establish causal explanations for model errors."
+                ]
+            }
+        }
+    },
+    "training_performed": false,
+    "checkpoints_modified": false,
+    "gpu_required": false,
+    "comparison_csv": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_4_PREDICTION_BEHAVIOUR/STEP_26_4_4_FINAL_BEHAVIOUR_REPORT/STEP_26_4_4_FINAL_MODEL_BEHAVIOUR_COMPARISON.csv"
+}
