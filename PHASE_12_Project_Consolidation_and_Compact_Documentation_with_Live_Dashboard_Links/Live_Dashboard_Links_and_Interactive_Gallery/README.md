@@ -1,40 +1,49 @@
 # DERMA-AI — Live Interactive Dashboard Gallery
 
-This directory provides direct access to the interactive research dashboards developed during different phases of the DERMA-AI project.
+## Overview
 
-All dashboards are hosted using **GitHub Pages**.
+This directory serves as the central gallery for accessing the interactive research dashboards developed throughout the DERMA-AI project.
 
-## Live Dashboard Links
+**Project Title:** Uncertainty-Aware Skin-Lesion Segmentation Using Deep Learning
 
-### Phase 06 — Baseline U-Net Development and Combined Loss Implementation
+The dashboards provide interactive visual representations of model development, training performance, uncertainty quantification, comprehensive evaluation, statistical analysis, and explainability.
 
-[Open Phase 06 Interactive Research Dashboard](https://ksumaiya2002-suma.github.io/Uncertainty-Aware-Skin-Lesion-Segmentation-Using-Deep-Learning/PHASE_06_Baseline_UNet_Development_and_Combined_Loss_Implementation/PHASE_06_Dashboard_and_Research_Analytics/PHASE_6_INTERACTIVE_RESEARCH_DASHBOARD.html)
+## Project Dashboards
 
-### Phase 08 — Training and Model Comparison
+The following research phases have interactive dashboards:
 
-[Open Phase 08 Complete Interactive Dashboard](https://ksumaiya2002-suma.github.io/Uncertainty-Aware-Skin-Lesion-Segmentation-Using-Deep-Learning/PHASE_08_Training_and_Model_Comparison/PHASE_08_Training_and_Model_Comparison/PHASE_8_FINAL_DASHBOARD/PHASE_8_COMPLETE_INTERACTIVE_DASHBOARD.html)
+| Phase | Dashboard |
+|---|---|
+| Phase 06 | Baseline U-Net Development and Combined Loss Implementation |
+| Phase 08 | Training and Model Comparison |
+| Phase 09 | Uncertainty Quantification Analysis |
+| Phase 10 | Comprehensive Model Evaluation |
+| Phase 11 | Statistical Analysis and Explainability |
 
-### Phase 09 — Uncertainty Quantification Analysis
+## Access Live Dashboards
 
-[Open Phase 09 Final Interactive Dashboard](https://ksumaiya2002-suma.github.io/Uncertainty-Aware-Skin-Lesion-Segmentation-Using-Deep-Learning/PHASE_09_Uncertainty_Quantification_Analysis_and_Interactive_Dashboard/PHASE_09_Uncertainty_Quantification_Analysis_and_Interactive_Dashboard/dashboard/PHASE_9_FINAL_INTERACTIVE_DASHBOARD.html)
+All five interactive dashboards are hosted through GitHub Pages.
 
-### Phase 10 — Comprehensive Model Evaluation
+**[View All Live Dashboard Links](DASHBOARD_LINKS.md)**
 
-[Open Phase 10 Final Dashboard](https://ksumaiya2002-suma.github.io/Uncertainty-Aware-Skin-Lesion-Segmentation-Using-Deep-Learning/PHASE_10_Comprehensive_Model_Evaluation/PHASE_10_7_Final_Documentation/PHASE_10_FINAL_DASHBOARD.html)
+## Technologies and Visualization
 
-### Phase 11 — Statistical Analysis and Explainability
-
-[Open Phase 11 Optimized Interactive Dashboard](https://ksumaiya2002-suma.github.io/Uncertainty-Aware-Skin-Lesion-Segmentation-Using-Deep-Learning/PHASE_11_Statistical_Analysis_and_Explainability/dashboard/PHASE_11_FINAL_DASHBOARD_OPTIMIZED.html)
-
----
+The project dashboards use interactive HTML-based visualizations and research outputs to present model performance, evaluation results, statistical comparisons, uncertainty analysis, and explainability.
 
 ## Dashboard Hosting
 
-- **Hosting Platform:** GitHub Pages
-- **Repository Branch:** main
-- **Deployment Source:** Repository root
-- **Dashboard Format:** Interactive HTML
+- **Platform:** GitHub Pages
+- **Repository:** DERMA-AI
+- **Branch:** main
+- **Format:** Interactive HTML dashboards
 
-## Project Note
+## Purpose
 
-These dashboards provide interactive visual access to the research outputs, model evaluation results, uncertainty analysis, statistical comparisons, and explainability components developed across the corresponding project phases.
+This gallery provides a centralized and accessible way for researchers, reviewers, and recruiters to explore the interactive outputs of the DERMA-AI project.
+
+It supports transparent presentation of the experimental workflow and research findings across the documented project phases.
+
+---
+
+**Project:** DERMA-AI  
+**Focus:** Deep Learning | Medical Image Segmentation | Uncertainty Quantification | Explainable AI
