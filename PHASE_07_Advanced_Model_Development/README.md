@@ -40,11 +40,11 @@ The `PHASE_7_FINAL_ANALYSIS` directory contains the final research analysis and 
 
 ## Project Workflow
 
-**Baseline U-Net → Attention U-Net → ResNet34 Attention U-Net → ResNet34 Attention U-Net V2 → Final Research Analysis**
+Baseline U-Net → Attention U-Net → ResNet34 Attention U-Net → ResNet34 Attention U-Net V2 → Final Research Analysis
 
 ## Scope and Integrity
 
-This phase documents the advanced model development and its associated research artifacts. Reported performance values and experimental conclusions should be interpreted using the corresponding verified training and evaluation records.
+This phase documents advanced model development and its associated research artifacts. Reported performance values and experimental conclusions should be interpreted using the corresponding verified training and evaluation records.
 
 No unverified performance metrics or experimental results are introduced in this documentation.
 
