@@ -1,0 +1,55 @@
+{
+    "phase": 11,
+    "step": "26.2.1",
+    "status": "PASS",
+    "source_files": {
+        "baseline": {
+            "path": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_2/baseline_unet.py",
+            "sha256": "1a38566df0d2e13cbb0efa0a4afb87d6c1366285c58823f3b55e5888ff81a27b",
+            "size_bytes": 3524
+        },
+        "attention": {
+            "path": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_7/PHASE_7_4/attention_unet.py",
+            "sha256": "c3db923043764c40dc1b9b24955473d924c092a0d97f163a4c65d824c4fea3ee",
+            "size_bytes": 3738
+        },
+        "attention_gate": {
+            "path": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_7/PHASE_7_4/attention_gate.py",
+            "sha256": "0eb87ecf0c5cc2dc11d46401215ddd79ad07352d3dcd8948550b550a69c37d7e",
+            "size_bytes": 2856
+        },
+        "resnet_v2": {
+            "path": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_7/PHASE_7_9/resnet34_attention_unet_v2.py",
+            "sha256": "aa126798fc05b310446814287763924104d0a9807d4c274e9e4238a822c54b51",
+            "size_bytes": 4294
+        },
+        "pretrained_loader": {
+            "path": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_8/PHASE_8_38_7/resnet34_pretrained_loader.py",
+            "sha256": "ed2435e1b356601c491c8b8e195bdcefe3d6ecbfa6c358af797c78cdaac76e21",
+            "size_bytes": 1679
+        }
+    },
+    "checkpoints": {
+        "baseline": {
+            "path": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_6/PHASE_6_6_6/CONTROLLED_EPOCH_1/CHECKPOINTS/best_checkpoint.pth",
+            "sha256": "879b9928e05b84331e99c60d9d6c744a5c079dd6b6006dc32778d7dd0ad08d93",
+            "size_bytes": 93276995
+        },
+        "attention": {
+            "path": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_8/PHASE_8_41/ATTENTION_UNET_TRAINING/CHECKPOINTS/best_checkpoint.pth",
+            "sha256": "bb2e8e56ae26aaa240730481a0c0cda6b7ffa799059d1af666c4eb50d0a950d5",
+            "size_bytes": 31501203
+        },
+        "resnet_v2": {
+            "path": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_8/PHASE_8_42/RESNET34_V2_TRAINING/CHECKPOINTS/best_checkpoint.pth",
+            "sha256": "a63c2399b42abd8cfe746d57c4e0e74617f165113022cddc6f3578638c5a5ff2",
+            "size_bytes": 296799269
+        }
+    },
+    "model_files_verified": 5,
+    "checkpoint_files_verified": 3,
+    "training_performed": false,
+    "checkpoint_modified": false,
+    "runtime": "CPU",
+    "generated_at": "2026-11-18T13:55:44.778716"
+}

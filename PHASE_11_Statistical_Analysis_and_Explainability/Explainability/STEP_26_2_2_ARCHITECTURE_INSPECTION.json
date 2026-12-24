@@ -1,0 +1,101 @@
+{
+  "BASELINE_UNET": {
+    "source": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_6/PHASE_6_2/baseline_unet.py",
+    "classes": {
+      "ConvBlock": {
+        "methods": {
+          "__init__": {
+            "line_start": 9,
+            "line_end": 32,
+            "source": "    def __init__(self, in_channels, out_channels):\n        super().__init__()\n\n        self.block = nn.Sequential(\n            nn.Conv2d(\n                in_channels,\n                out_channels,\n                kernel_size=3,\n                padding=1,\n                bias=False\n            ),\n            nn.BatchNorm2d(out_channels),\n            nn.ReLU(inplace=True),\n\n            nn.Conv2d(\n                out_channels,\n                out_channels,\n                kernel_size=3,\n                padding=1,\n                bias=False\n            ),\n            nn.BatchNorm2d(out_channels),\n            nn.ReLU(inplace=True)\n        )"
+          },
+          "forward": {
+            "line_start": 34,
+            "line_end": 35,
+            "source": "    def forward(self, x):\n        return self.block(x)"
+          }
+        }
+      },
+      "UNet": {
+        "methods": {
+          "__init__": {
+            "line_start": 41,
+            "line_end": 124,
+            "source": "    def __init__(\n        self,\n        in_channels=3,\n        out_channels=1,\n        base_channels=32\n    ):\n        super().__init__()\n\n        # Encoder\n        self.enc1 = ConvBlock(\n            in_channels, base_channels\n        )\n\n        self.enc2 = ConvBlock(\n            base_channels, base_channels * 2\n        )\n\n        self.enc3 = ConvBlock(\n            base_channels * 2, base_channels * 4\n        )\n\n        self.enc4 = ConvBlock(\n            base_channels * 4, base_channels * 8\n        )\n\n        self.pool = nn.MaxPool2d(kernel_size=2, stride=2)\n\n        # Bottleneck\n        self.bottleneck = ConvBlock(\n            base_channels * 8,\n            base_channels * 16\n        )\n\n        # Decoder\n        self.up4 = nn.ConvTranspose2d(\n            base_channels * 16,\n            base_channels * 8,\n            kernel_size=2,\n            stride=2\n        )\n        self.dec4 = ConvBlock(\n            base_channels * 16,\n            base_channels * 8\n        )\n\n        self.up3 = nn.ConvTranspose2d(\n            base_channels * 8,\n            base_channels * 4,\n            kernel_size=2,\n            stride=2\n        )\n        self.dec3 = ConvBlock(\n            base_channels * 8,\n            base_channels * 4\n        )\n\n        self.up2 = nn.ConvTranspose2d(\n            base_channels * 4,\n            base_channels * 2,\n            kernel_size=2,\n            stride=2\n        )\n        self.dec2 = ConvBlock(\n            base_channels * 4,\n            base_channels * 2\n        )\n\n        self.up1 = nn.ConvTranspose2d(\n            base_channels * 2,\n            base_channels,\n            kernel_size=2,\n            stride=2\n        )\n        self.dec1 = ConvBlock(\n            base_channels * 2,\n            base_channels\n        )\n\n        # Final output layer: raw logits\n        self.final_conv = nn.Conv2d(\n            base_channels,\n            out_channels,\n            kernel_size=1\n        )"
+          },
+          "forward": {
+            "line_start": 126,
+            "line_end": 154,
+            "source": "    def forward(self, x):\n\n        # Encoder\n        e1 = self.enc1(x)\n        e2 = self.enc2(self.pool(e1))\n        e3 = self.enc3(self.pool(e2))\n        e4 = self.enc4(self.pool(e3))\n\n        # Bottleneck\n        b = self.bottleneck(self.pool(e4))\n\n        # Decoder + skip connections\n        d4 = self.up4(b)\n        d4 = torch.cat([d4, e4], dim=1)\n        d4 = self.dec4(d4)\n\n        d3 = self.up3(d4)\n        d3 = torch.cat([d3, e3], dim=1)\n        d3 = self.dec3(d3)\n\n        d2 = self.up2(d3)\n        d2 = torch.cat([d2, e2], dim=1)\n        d2 = self.dec2(d2)\n\n        d1 = self.up1(d2)\n        d1 = torch.cat([d1, e1], dim=1)\n        d1 = self.dec1(d1)\n\n        return self.final_conv(d1)"
+          }
+        }
+      }
+    }
+  },
+  "ATTENTION_UNET": {
+    "source": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_7/PHASE_7_4/attention_unet.py",
+    "classes": {
+      "ConvBlock": {
+        "methods": {
+          "__init__": {
+            "line_start": 10,
+            "line_end": 27,
+            "source": "    def __init__(self, in_channels, out_channels):\n        super().__init__()\n\n        self.block = nn.Sequential(\n            nn.Conv2d(\n                in_channels, out_channels,\n                kernel_size=3, padding=1, bias=False\n            ),\n            nn.BatchNorm2d(out_channels),\n            nn.ReLU(inplace=False),\n\n            nn.Conv2d(\n                out_channels, out_channels,\n                kernel_size=3, padding=1, bias=False\n            ),\n            nn.BatchNorm2d(out_channels),\n            nn.ReLU(inplace=False)\n        )"
+          },
+          "forward": {
+            "line_start": 29,
+            "line_end": 30,
+            "source": "    def forward(self, x):\n        return self.block(x)"
+          }
+        }
+      },
+      "AttentionUNet": {
+        "methods": {
+          "__init__": {
+            "line_start": 46,
+            "line_end": 96,
+            "source": "    def __init__(\n        self,\n        in_channels=3,\n        out_channels=1,\n        base_channels=32\n    ):\n        super().__init__()\n\n        b = base_channels\n\n        # Encoder\n        self.enc1 = ConvBlock(in_channels, b)\n        self.enc2 = ConvBlock(b, b * 2)\n        self.enc3 = ConvBlock(b * 2, b * 4)\n        self.enc4 = ConvBlock(b * 4, b * 8)\n\n        self.pool = nn.MaxPool2d(2)\n\n        # Bottleneck\n        self.bottleneck = ConvBlock(b * 8, b * 16)\n\n        # Decoder upsampling\n        self.up4 = nn.ConvTranspose2d(\n            b * 16, b * 8, kernel_size=2, stride=2\n        )\n        self.up3 = nn.ConvTranspose2d(\n            b * 8, b * 4, kernel_size=2, stride=2\n        )\n        self.up2 = nn.ConvTranspose2d(\n            b * 4, b * 2, kernel_size=2, stride=2\n        )\n        self.up1 = nn.ConvTranspose2d(\n            b * 2, b, kernel_size=2, stride=2\n        )\n\n        # Attention gates\n        self.ag4 = AttentionGate(b * 8, b * 8)\n        self.ag3 = AttentionGate(b * 4, b * 4)\n        self.ag2 = AttentionGate(b * 2, b * 2)\n        self.ag1 = AttentionGate(b, b)\n\n        # Decoder convolution blocks\n        self.dec4 = ConvBlock(b * 16, b * 8)\n        self.dec3 = ConvBlock(b * 8, b * 4)\n        self.dec2 = ConvBlock(b * 4, b * 2)\n        self.dec1 = ConvBlock(b * 2, b)\n\n        # Output projection\n        self.output_conv = nn.Conv2d(\n            b, out_channels, kernel_size=1\n        )"
+          },
+          "forward": {
+            "line_start": 98,
+            "line_end": 148,
+            "source": "    def forward(self, x, return_attention=False):\n\n        # Encoder path\n        e1 = self.enc1(x)\n        e2 = self.enc2(self.pool(e1))\n        e3 = self.enc3(self.pool(e2))\n        e4 = self.enc4(self.pool(e3))\n\n        # Bottleneck\n        bottleneck = self.bottleneck(self.pool(e4))\n\n        # Decoder stage 4\n        u4 = self.up4(bottleneck)\n        a4, alpha4 = self.ag4(\n            e4, u4, return_attention=True\n        )\n        d4 = self.dec4(torch.cat([a4, u4], dim=1))\n\n        # Decoder stage 3\n        u3 = self.up3(d4)\n        a3, alpha3 = self.ag3(\n            e3, u3, return_attention=True\n        )\n        d3 = self.dec3(torch.cat([a3, u3], dim=1))\n\n        # Decoder stage 2\n        u2 = self.up2(d3)\n        a2, alpha2 = self.ag2(\n            e2, u2, return_attention=True\n        )\n        d2 = self.dec2(torch.cat([a2, u2], dim=1))\n\n        # Decoder stage 1\n        u1 = self.up1(d2)\n        a1, alpha1 = self.ag1(\n            e1, u1, return_attention=True\n        )\n        d1 = self.dec1(torch.cat([a1, u1], dim=1))\n\n        logits = self.output_conv(d1)\n\n        if return_attention:\n            attention_maps = {\n                \"AG4\": alpha4,\n                \"AG3\": alpha3,\n                \"AG2\": alpha2,\n                \"AG1\": alpha1\n            }\n            return logits, attention_maps\n\n        return logits"
+          }
+        }
+      }
+    }
+  },
+  "RESNET34_ATTENTION_UNET_V2": {
+    "source": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_7/PHASE_7_9/resnet34_attention_unet_v2.py",
+    "classes": {
+      "DecoderBlock": {
+        "methods": {
+          "__init__": {
+            "line_start": 12,
+            "line_end": 33,
+            "source": "    def __init__(self, in_channels, skip_channels, out_channels):\n        super().__init__()\n\n        self.up = nn.ConvTranspose2d(\n            in_channels, out_channels, 2, stride=2\n        )\n\n        self.conv = nn.Sequential(\n            nn.Conv2d(\n                out_channels + skip_channels,\n                out_channels, 3, padding=1, bias=False\n            ),\n            nn.BatchNorm2d(out_channels),\n            nn.ReLU(inplace=False),\n\n            nn.Conv2d(\n                out_channels, out_channels,\n                3, padding=1, bias=False\n            ),\n            nn.BatchNorm2d(out_channels),\n            nn.ReLU(inplace=False)\n        )"
+          },
+          "forward": {
+            "line_start": 35,
+            "line_end": 47,
+            "source": "    def forward(self, x, skip):\n\n        x = self.up(x)\n\n        if x.shape[2:] != skip.shape[2:]:\n            x = F.interpolate(\n                x,\n                size=skip.shape[2:],\n                mode=\"bilinear\",\n                align_corners=False\n            )\n\n        return self.conv(torch.cat([x, skip], dim=1))"
+          }
+        }
+      },
+      "ResNet34AttentionUNet": {
+        "methods": {
+          "__init__": {
+            "line_start": 52,
+            "line_end": 96,
+            "source": "    def __init__(self, in_channels=3, out_channels=1):\n\n        super().__init__()\n\n        if in_channels != 3:\n            raise ValueError(\"Expected RGB input with 3 channels.\")\n\n        # No pretrained weights loaded.\n        backbone = models.resnet34(weights=None)\n\n        self.conv1 = backbone.conv1\n        self.bn1 = backbone.bn1\n        self.relu = backbone.relu\n        self.maxpool = backbone.maxpool\n\n        self.layer1 = backbone.layer1\n        self.layer2 = backbone.layer2\n        self.layer3 = backbone.layer3\n        self.layer4 = backbone.layer4\n\n        # Explicit gating-channel projections.\n        self.gate_proj4 = nn.Conv2d(512, 256, 1)\n        self.gate_proj3 = nn.Conv2d(256, 128, 1)\n        self.gate_proj2 = nn.Conv2d(128, 64, 1)\n        self.gate_proj1 = nn.Conv2d(64, 64, 1)\n\n        # Attention Gates.\n        self.ag4 = AttentionGate(256, 256)\n        self.ag3 = AttentionGate(128, 128)\n        self.ag2 = AttentionGate(64, 64)\n        self.ag1 = AttentionGate(64, 64)\n\n        # Decoder.\n        self.dec4 = DecoderBlock(512, 256, 256)\n        self.dec3 = DecoderBlock(256, 128, 128)\n        self.dec2 = DecoderBlock(128, 64, 64)\n        self.dec1 = DecoderBlock(64, 64, 64)\n\n        self.final_up = nn.Sequential(\n            nn.ConvTranspose2d(64, 32, 2, stride=2),\n            nn.BatchNorm2d(32),\n            nn.ReLU(inplace=False)\n        )\n\n        self.output_conv = nn.Conv2d(32, out_channels, 1)"
+          },
+          "forward": {
+            "line_start": 98,
+            "line_end": 166,
+            "source": "    def forward(self, x, return_attention=False):\n\n        input_size = x.shape[2:]\n\n        # ResNet34 encoder.\n        stem = self.relu(self.bn1(self.conv1(x)))\n\n        e1 = self.layer1(self.maxpool(stem))\n        e2 = self.layer2(e1)\n        e3 = self.layer3(e2)\n        e4 = self.layer4(e3)\n\n        # AG4: 512 -> 256 gating projection.\n        g4 = self.gate_proj4(e4)\n\n        skip4, alpha4 = self.ag4(\n            e3, g4, return_attention=True\n        )\n\n        d4 = self.dec4(e4, skip4)\n\n        # AG3: 256 -> 128 gating projection.\n        g3 = self.gate_proj3(d4)\n\n        skip3, alpha3 = self.ag3(\n            e2, g3, return_attention=True\n        )\n\n        d3 = self.dec3(d4, skip3)\n\n        # AG2: 128 -> 64 gating projection.\n        g2 = self.gate_proj2(d3)\n\n        skip2, alpha2 = self.ag2(\n            e1, g2, return_attention=True\n        )\n\n        d2 = self.dec2(d3, skip2)\n\n        # AG1: 64 -> 64 gating projection.\n        g1 = self.gate_proj1(d2)\n\n        skip1, alpha1 = self.ag1(\n            stem, g1, return_attention=True\n        )\n\n        d1 = self.dec1(d2, skip1)\n\n        # Final segmentation logits.\n        output = self.final_up(d1)\n        output = self.output_conv(output)\n\n        if output.shape[2:] != input_size:\n            output = F.interpolate(\n                output,\n                size=input_size,\n                mode=\"bilinear\",\n                align_corners=False\n            )\n\n        if return_attention:\n            return output, {\n                \"AG4\": alpha4,\n                \"AG3\": alpha3,\n                \"AG2\": alpha2,\n                \"AG1\": alpha1\n            }\n\n        return output"
+          }
+        }
+      }
+    }
+  }
+}

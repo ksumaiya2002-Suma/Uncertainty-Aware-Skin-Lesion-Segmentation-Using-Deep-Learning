@@ -1,0 +1,57 @@
+{
+    "step": "26.2.4",
+    "status": "PASS",
+    "representative_images": [
+        {
+            "group": "Small",
+            "image_id": "ISIC_0012576",
+            "image_path": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_5/PHASE_5_2/PHASE_5_2_3/images/ISIC_0012576.png",
+            "image_shape": [
+                512,
+                512,
+                3
+            ],
+            "mask_shape": [
+                512,
+                512
+            ],
+            "mask_foreground_fraction": 0.06081390380859375,
+            "status": "PASS"
+        },
+        {
+            "group": "Medium",
+            "image_id": "ISIC_0018472",
+            "image_path": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_5/PHASE_5_2/PHASE_5_2_3/images/ISIC_0018472.png",
+            "image_shape": [
+                512,
+                512,
+                3
+            ],
+            "mask_shape": [
+                512,
+                512
+            ],
+            "mask_foreground_fraction": 0.15932464599609375,
+            "status": "PASS"
+        },
+        {
+            "group": "Large",
+            "image_id": "ISIC_0017460",
+            "image_path": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_5/PHASE_5_2/PHASE_5_2_3/images/ISIC_0017460.png",
+            "image_shape": [
+                512,
+                512,
+                3
+            ],
+            "mask_shape": [
+                512,
+                512
+            ],
+            "mask_foreground_fraction": 0.31043243408203125,
+            "status": "PASS"
+        }
+    ],
+    "training_performed": false,
+    "checkpoints_modified": false,
+    "generated_at": "2026-11-18T14:02:06.110580"
+}

@@ -1,0 +1,10 @@
+group,image_id,model,gradcam_target_layer,target_score,gradcam_min,gradcam_max,gradcam_mean,attention_gate_count,status
+Small,ISIC_0012576,Baseline U-Net,bottleneck.block.5,5.818227767944336,0.0,1.0,0.07224205136299133,0,PASS
+Small,ISIC_0012576,Attention U-Net,bottleneck.block.5,2.739180088043213,0.0,1.0,0.04806269332766533,4,PASS
+Small,ISIC_0012576,ResNet34 Attention U-Net V2,layer4.2,6.685982704162598,0.0,1.0,0.034022096544504166,4,PASS
+Medium,ISIC_0018472,Baseline U-Net,bottleneck.block.5,5.3771748542785645,0.0,1.0,0.0992753878235817,0,PASS
+Medium,ISIC_0018472,Attention U-Net,bottleneck.block.5,4.277144432067871,0.0,1.0,0.08832542598247528,4,PASS
+Medium,ISIC_0018472,ResNet34 Attention U-Net V2,layer4.2,6.760375499725342,0.0,1.0,0.10520847141742706,4,PASS
+Large,ISIC_0017460,Baseline U-Net,bottleneck.block.5,3.5254476070404053,0.0,1.0,0.11886247992515564,0,PASS
+Large,ISIC_0017460,Attention U-Net,bottleneck.block.5,4.001896381378174,0.0,1.0,0.23125557601451874,4,PASS
+Large,ISIC_0017460,ResNet34 Attention U-Net V2,layer4.2,5.452566623687744,0.0,1.0,0.20661869645118713,4,PASS

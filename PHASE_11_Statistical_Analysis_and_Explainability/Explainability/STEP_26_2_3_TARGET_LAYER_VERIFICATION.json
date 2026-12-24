@@ -1,0 +1,132 @@
+{
+    "step": "26.2.3",
+    "status": "PASS",
+    "device": "cpu",
+    "models": {
+        "Baseline U-Net": {
+            "target_layer": "bottleneck.block.5",
+            "activation_shape": [
+                1,
+                512,
+                32,
+                32
+            ],
+            "gradient_shape": [
+                1,
+                512,
+                32,
+                32
+            ],
+            "logits_shape": [
+                1,
+                1,
+                512,
+                512
+            ],
+            "attention_shapes": {},
+            "activation_finite": true,
+            "gradient_finite": true
+        },
+        "Attention U-Net": {
+            "target_layer": "bottleneck.block.5",
+            "activation_shape": [
+                1,
+                512,
+                32,
+                32
+            ],
+            "gradient_shape": [
+                1,
+                512,
+                32,
+                32
+            ],
+            "logits_shape": [
+                1,
+                1,
+                512,
+                512
+            ],
+            "attention_shapes": {
+                "AG4": [
+                    1,
+                    1,
+                    64,
+                    64
+                ],
+                "AG3": [
+                    1,
+                    1,
+                    128,
+                    128
+                ],
+                "AG2": [
+                    1,
+                    1,
+                    256,
+                    256
+                ],
+                "AG1": [
+                    1,
+                    1,
+                    512,
+                    512
+                ]
+            },
+            "activation_finite": true,
+            "gradient_finite": true
+        },
+        "ResNet34 Attention U-Net V2": {
+            "target_layer": "layer4.2",
+            "activation_shape": [
+                1,
+                512,
+                16,
+                16
+            ],
+            "gradient_shape": [
+                1,
+                512,
+                16,
+                16
+            ],
+            "logits_shape": [
+                1,
+                1,
+                512,
+                512
+            ],
+            "attention_shapes": {
+                "AG4": [
+                    1,
+                    1,
+                    32,
+                    32
+                ],
+                "AG3": [
+                    1,
+                    1,
+                    64,
+                    64
+                ],
+                "AG2": [
+                    1,
+                    1,
+                    128,
+                    128
+                ],
+                "AG1": [
+                    1,
+                    1,
+                    256,
+                    256
+                ]
+            },
+            "activation_finite": true,
+            "gradient_finite": true
+        }
+    },
+    "training_performed": false,
+    "checkpoints_modified": false,
+    "generated_at": "2026-11-18T14:00:46.968536"
+}
