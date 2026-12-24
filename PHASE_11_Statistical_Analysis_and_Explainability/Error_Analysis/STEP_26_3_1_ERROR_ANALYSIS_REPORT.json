@@ -1,0 +1,20 @@
+{
+    "step": "26.3.1",
+    "status": "PASS",
+    "device": "cpu",
+    "threshold": 0.5,
+    "models_analyzed": 3,
+    "validation_images": 100,
+    "per_image_records": 300,
+    "aggregate_model_records": 3,
+    "representative_images": 3,
+    "visualization_figures": 3,
+    "error_map_files": 9,
+    "training_performed": false,
+    "checkpoints_modified": false,
+    "per_image_csv": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_3_ERROR_ANALYSIS/STEP_26_3_1_PIXEL_LEVEL_ERROR_ANALYSIS/STEP_26_3_1_PER_IMAGE_ERROR_METRICS.csv",
+    "aggregate_csv": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_3_ERROR_ANALYSIS/STEP_26_3_1_PIXEL_LEVEL_ERROR_ANALYSIS/STEP_26_3_1_MODEL_AGGREGATE_ERROR_METRICS.csv",
+    "visualization_directory": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_3_ERROR_ANALYSIS/STEP_26_3_1_PIXEL_LEVEL_ERROR_ANALYSIS/VISUALIZATIONS",
+    "error_map_directory": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_3_ERROR_ANALYSIS/STEP_26_3_1_PIXEL_LEVEL_ERROR_ANALYSIS/ERROR_MAPS",
+    "generated_at": "2026-11-18T14:07:46.477987"
+}

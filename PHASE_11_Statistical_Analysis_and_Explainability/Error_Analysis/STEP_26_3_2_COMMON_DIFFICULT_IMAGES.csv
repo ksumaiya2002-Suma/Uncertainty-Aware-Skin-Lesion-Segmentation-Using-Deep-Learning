@@ -1,0 +1,5 @@
+Image_ID,Attention U-Net,Baseline U-Net,ResNet34 Attention U-Net V2,Difficult_Model_Count
+ISIC_0012346,True,True,True,3
+ISIC_0020999,True,True,True,3
+ISIC_0021714,True,True,True,3
+ISIC_0021914,True,True,True,3

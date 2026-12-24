@@ -1,0 +1,4 @@
+Model,Highest_FN,Highest_FP,Highest_Pixel_Error,Lowest_Dice
+Attention U-Net,1,1,1,1
+Baseline U-Net,1,1,1,1
+ResNet34 Attention U-Net V2,1,1,1,1

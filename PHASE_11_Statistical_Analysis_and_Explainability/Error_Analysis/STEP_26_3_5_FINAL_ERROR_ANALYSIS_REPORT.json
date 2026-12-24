@@ -1,0 +1,20 @@
+{
+    "step": "26.3.5",
+    "status": "PASS",
+    "validation_images": 100,
+    "models": 3,
+    "image_model_records": 300,
+    "common_difficult_images": 4,
+    "failure_cases": 12,
+    "all_models_fp_dominant_images": 63,
+    "all_models_fn_dominant_images": 13,
+    "highest_global_dice_model": "ResNet34 Attention U-Net V2",
+    "lowest_pixel_error_model": "ResNet34 Attention U-Net V2",
+    "training_performed": false,
+    "checkpoints_modified": false,
+    "markdown_report": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_3_ERROR_ANALYSIS/STEP_26_3_5_FINAL_ERROR_ANALYSIS_REPORT/PHASE_11_STEP_26_3_FINAL_ERROR_ANALYSIS.md",
+    "consolidated_csv": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_3_ERROR_ANALYSIS/STEP_26_3_5_FINAL_ERROR_ANALYSIS_REPORT/STEP_26_3_5_CONSOLIDATED_MODEL_ERROR_ANALYSIS.csv",
+    "difficult_image_csv": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_3_ERROR_ANALYSIS/STEP_26_3_5_FINAL_ERROR_ANALYSIS_REPORT/STEP_26_3_5_DIFFICULT_IMAGE_SUMMARY.csv",
+    "failure_summary_csv": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_11_STATISTICAL_ANALYSIS_EXPLAINABILITY/STEP_26_3_ERROR_ANALYSIS/STEP_26_3_5_FINAL_ERROR_ANALYSIS_REPORT/STEP_26_3_5_FAILURE_CASE_SUMMARY.csv",
+    "generated_at": "2026-11-18T14:22:05.613313"
+}
