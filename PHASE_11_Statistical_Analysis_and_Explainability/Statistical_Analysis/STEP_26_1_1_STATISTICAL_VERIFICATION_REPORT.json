@@ -1,0 +1,30 @@
+{
+    "phase": 11,
+    "step": "26.1.1",
+    "title": "Statistical Evidence Verification",
+    "status": "PASS",
+    "verified_artifacts": {
+        "phase8_paired_tests": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_8/PHASE_8_47/STATISTICAL_COMPARISON/STEP_23_47_PAIRED_STATISTICAL_TESTS.csv",
+        "phase8_statistical_report": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_8/PHASE_8_47/STATISTICAL_COMPARISON/STEP_23_47_STATISTICAL_REPORT.json",
+        "phase8_performance_ci": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_8/PHASE_8_48/PERFORMANCE_CONFIDENCE_INTERVALS/STEP_23_48_MODEL_PERFORMANCE_CI.csv",
+        "phase8_ci_report": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_8/PHASE_8_48/PERFORMANCE_CONFIDENCE_INTERVALS/STEP_23_48_PERFORMANCE_CI_REPORT.json",
+        "phase10_global_metrics": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_9/PHASE_10_COMPREHENSIVE_EVALUATION/STEP_25_2_PIXEL_WISE_EVALUATION/STEP_25_2_GLOBAL_PIXEL_METRICS.csv",
+        "phase10_boundary_metrics": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_9/PHASE_10_COMPREHENSIVE_EVALUATION/STEP_25_3_BOUNDARY_EVALUATION/STEP_25_3_MODEL_BOUNDARY_SUMMARY.csv",
+        "phase10_threshold_metrics": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_9/PHASE_10_COMPREHENSIVE_EVALUATION/STEP_25_4_THRESHOLD_ANALYSIS/STEP_25_4_GLOBAL_THRESHOLD_METRICS.csv",
+        "phase10_size_metrics": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_9/PHASE_10_COMPREHENSIVE_EVALUATION/STEP_25_5_LESION_SIZE_ANALYSIS/STEP_25_5_SIZE_WISE_MODEL_PERFORMANCE.csv",
+        "phase10_completion": "/content/drive/MyDrive/SKIN_LESION_PROJECT/PHASE_9/PHASE_10_COMPREHENSIVE_EVALUATION/STEP_25_7_FINAL_DOCUMENTATION/PHASE_10_FINAL_COMPLETION_REPORT.json"
+    },
+    "missing_artifacts": [],
+    "paired_comparison_rows": 6,
+    "confidence_interval_rows": 3,
+    "global_metric_rows": 3,
+    "boundary_metric_rows": 3,
+    "threshold_metric_rows": 15,
+    "lesion_size_metric_rows": 9,
+    "phase10_status": "COMPLETED",
+    "statistical_tests_recalculated": false,
+    "training_performed": false,
+    "checkpoints_modified": false,
+    "runtime": "CPU",
+    "verified_at": "2026-11-18T13:52:52.072863"
+}
