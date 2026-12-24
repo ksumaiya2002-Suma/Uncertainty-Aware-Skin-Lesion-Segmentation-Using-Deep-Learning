@@ -15,7 +15,7 @@ This phase focuses on the development and validation of the baseline U-Net archi
 
 ## Project Structure
 
-This folder contains six subfolders, each dedicated to a specific stage of Phase 06.
+This folder contains phase-specific subfolders, each dedicated to a distinct stage of Phase 06.
 
 ## Data Integrity
 
