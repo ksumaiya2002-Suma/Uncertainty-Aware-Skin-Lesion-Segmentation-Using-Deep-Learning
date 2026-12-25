@@ -2,33 +2,74 @@
 
 ## Overview
 
-This directory serves as the central gallery for accessing the interactive research dashboards developed throughout the DERMA-AI project.
+Welcome to the **DERMA-AI Interactive Dashboard Gallery**.
 
-**Project Title:** Uncertainty-Aware Skin-Lesion Segmentation Using Deep Learning
+This directory provides centralized access to interactive research dashboards developed during different phases of the project:
 
-The dashboards provide interactive visual representations of model development, training performance, uncertainty quantification, comprehensive evaluation, statistical analysis, and explainability.
+**Project:** Uncertainty-Aware Skin-Lesion Segmentation Using Deep Learning
 
-## Project Dashboards
+The dashboards present research outputs through interactive visualizations covering model development, training performance, uncertainty quantification, comprehensive evaluation, statistical analysis, and explainable AI.
 
-The following research phases have interactive dashboards:
+## Interactive Research Dashboards
 
-| Phase | Dashboard |
-|---|---|
-| Phase 06 | Baseline U-Net Development and Combined Loss Implementation |
-| Phase 08 | Training and Model Comparison |
-| Phase 09 | Uncertainty Quantification Analysis |
-| Phase 10 | Comprehensive Model Evaluation |
-| Phase 11 | Statistical Analysis and Explainability |
+Explore the five interactive dashboards developed throughout the DERMA-AI project.
 
-## Access Live Dashboards
+### Phase 06 — Baseline U-Net Development and Combined Loss Implementation
+
+**Focus:** Baseline segmentation architecture and combined loss implementation.
+
+Explore the research dashboard documenting the baseline U-Net development phase.
+
+[Open Phase 06 Interactive Dashboard](./DASHBOARD_LINKS.md)
+
+### Phase 08 — Training and Model Comparison
+
+**Focus:** Model training, performance monitoring, and comparative analysis.
+
+Explore the interactive dashboard presenting the training and model comparison phase.
+
+[Open Phase 08 Interactive Dashboard](./DASHBOARD_LINKS.md)
+
+### Phase 09 — Uncertainty Quantification Analysis
+
+**Focus:** Predictive uncertainty, entropy analysis, and test-time augmentation.
+
+Explore the dashboard dedicated to uncertainty quantification and analysis.
+
+[Open Phase 09 Interactive Dashboard](./DASHBOARD_LINKS.md)
+
+### Phase 10 — Comprehensive Model Evaluation
+
+**Focus:** Segmentation performance and comprehensive evaluation.
+
+Explore the dashboard presenting the model evaluation research outputs.
+
+[Open Phase 10 Interactive Dashboard](./DASHBOARD_LINKS.md)
+
+### Phase 11 — Statistical Analysis and Explainability
+
+**Focus:** Statistical analysis, prediction behaviour, error analysis, and explainable AI.
+
+Explore the optimized interactive dashboard for statistical analysis and explainability.
+
+[Open Phase 11 Interactive Dashboard](./DASHBOARD_LINKS.md)
+
+## Access All Dashboard Links
 
 All five interactive dashboards are hosted through GitHub Pages.
 
-**[View All Live Dashboard Links](DASHBOARD_LINKS.md)**
+**[View the Complete Dashboard Link Directory](./DASHBOARD_LINKS.md)**
 
 ## Technologies and Visualization
 
-The project dashboards use interactive HTML-based visualizations and research outputs to present model performance, evaluation results, statistical comparisons, uncertainty analysis, and explainability.
+The project dashboards use interactive HTML-based visualizations and research outputs to communicate:
+
+- Model development and architecture comparisons
+- Training and validation performance
+- Predictive uncertainty analysis
+- Segmentation evaluation results
+- Statistical comparisons
+- Error analysis and explainability
 
 ## Dashboard Hosting
 
@@ -39,11 +80,11 @@ The project dashboards use interactive HTML-based visualizations and research ou
 
 ## Purpose
 
-This gallery provides a centralized and accessible way for researchers, reviewers, and recruiters to explore the interactive outputs of the DERMA-AI project.
+This gallery provides a centralized presentation of the interactive research outputs developed throughout DERMA-AI.
 
-It supports transparent presentation of the experimental workflow and research findings across the documented project phases.
+It is intended to help researchers, reviewers, and recruiters explore the project's experimental workflow, evaluation results, and analytical findings.
 
 ---
 
 **Project:** DERMA-AI  
-**Focus:** Deep Learning | Medical Image Segmentation | Uncertainty Quantification | Explainable AI
+**Domain:** Deep Learning | Medical Image Segmentation | Uncertainty Quantification | Explainable AI
